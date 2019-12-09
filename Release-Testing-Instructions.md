@@ -9,6 +9,48 @@
 
 This document contains all the testing instructions for new features and enhancement that are added to each new release. Bugfix testing instructions will remain part of each PR only.
 
+# 3.9
+
+### Product Blocks
+
+WooCommerce Product Blocks 2.5 is included in this release. WooCommerce Products Blocks is our eCommerce focused blocks for the Gutenberg editor that has been part of WordPress since 5.0.
+
+The first Product Blocks were included in WooCommerce 3.6. With the inclusion of Product Blocks 2.5 in WooCommerce 3.9, new blocks were added:
+
+- All Products Block
+
+To give merchants the power to change what product data is shown via the All Products block, we’ve introduced a new UI within the block itself to customize content using:
+
+- Inner Blocks
+
+To help customers find products, we’ve introduced an initial batch of filtering blocks which work alongside the All Products Block specifically:
+
+- Filter by Price
+- Filter by Attribute
+- Active Filters
+
+In order to have access to the new Product Blocks, you will need to have WordPress 5.3+ installed or have the latest version of the Gutenberg Editor plugin installed.
+
+To test, you’ll want to add a new page or post and add each of the new blocks to that page. Some areas to focus on:
+
+- Blocks discoverability
+- Add, edit, publish and delete block
+- Block customization
+
+To test the Inner Blocks:
+
+- Add All Products Block
+- Click on the pencil icon on the block to edit it
+- Edit the blocks inside the preview 
+
+Putting all the block together and test:
+
+- Add Columns Block
+- Select the number of columns (for example, 2)
+- You can now add different blicks to each column
+- You can add All Products Block to the first column
+- You can add filter blocks to the second column
+
 # 3.8
 
 ### Product Blocks
