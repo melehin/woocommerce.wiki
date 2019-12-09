@@ -2,6 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 ## Table of Contents
 
+- [3.9](#39)
 - [3.8](#38)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
