@@ -51,6 +51,24 @@ Putting all the block together and test:
 - You can add All Products Block to the first column
 - You can add filter blocks to the second column
 
+If you need more details about recent WooCommerce Blocks changes, visit [WC Blocks 2.5 Release Notes](https://woocommerce.wordpress.com/2019/11/19/wc-blocks-2-5-release-notes/). 
+
+### New Onboarding Experience
+
+This release adds an a/b test to the setup wizard, which for 10% of users will allow opt-in to the new WooCommerce Admin onboarding experience. This allows us to test our changes, prior to launching for all new users next year.
+
+For users in the test group, the WooCommerce Admin installation step is done before anything else, and the user is redirected to the new onboarding experience after install.
+
+To test:
+
+- Uninstall WooCommerce Admin plugin (if you have it installed);
+- Go to `/wp-admin/admin.php?page=wc-setup` and try your luck with the a/b test logic. If you are part of the 90% that gets selected for the `a` (control) version, you should just see the normal setup wizard with no changes;
+- Update the `woocommerce_setup_ab_wc_admin_onboarding` option in your database to `b`;
+- Go back to `/wp-admin/admin.php?page=wc-setup` - you should now see the onboarding prompt screen;
+- Test the continue/skip link and make sure you can use the normal setup wizard;
+- Go back to `/wp-admin/admin.php?page=wc-setup` once again, and click `Yes Please`;
+- WooCommerce Admin should be installed, and you should be redirected to the start of the new onboarding experience.
+
 # 3.8
 
 ### Product Blocks
