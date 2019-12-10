@@ -92,6 +92,16 @@ Note that if the bar is styled as shown below, something is not working correctl
 
 ![](https://cldup.com/-Qbp2bXCZe.png)
 
+2) The refund of a manually added fee to order now shows the correct amount on the line item.
+
+To test:
+
+- Place an order and manually add a fee to that order (note that in order to do that, you'd need to change the order status to `on hold` first and save it. Once done, you'd see an option to `Add items` to an order. After clicking on it, you'd be able to add a fee to an order );
+- Save the order with an added fee;
+- Refund the product in the order and partially refund the fee;
+- The refund shown on the fee should be the correct partial amount that was refunded. See screenshot below for an explanation:
+
+![](https://cldup.com/0MecXwjhNf.jpg)
 
 # 3.8
 
