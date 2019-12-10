@@ -62,12 +62,36 @@ For users in the test group, the WooCommerce Admin installation step is done bef
 To test:
 
 - Uninstall WooCommerce Admin plugin (if you have it installed);
-- Go to `/wp-admin/admin.php?page=wc-setup` and try your luck with the a/b test logic. If you are part of the 90% that gets selected for the `a` (control) version, you should just see the normal setup wizard with no changes;
-- Update the `woocommerce_setup_ab_wc_admin_onboarding` option in your database to `b`;
-- Go back to `/wp-admin/admin.php?page=wc-setup` - you should now see the onboarding prompt screen;
+- Go to `/wp-admin/admin.php?page=wc-setup` and try your luck with the a/b test logic. If you are part of the 90% that gets selected for the `a` (control) version, you should just see the normal setup wizard with no changes as shown below:
+
+![](https://cldup.com/jhDZMAPt6C.png)
+
+- Update the `woocommerce_setup_ab_wc_admin_onboarding` option in your database to `b` to enable new onboarding experience;
+- Go back to `/wp-admin/admin.php?page=wc-setup` - you should now see the new onboarding prompt screen that looks like this:
+
+![](https://cldup.com/5xcXhWbGs5.png)
+
 - Test the continue/skip link and make sure you can use the normal setup wizard;
 - Go back to `/wp-admin/admin.php?page=wc-setup` once again, and click `Yes Please`;
 - WooCommerce Admin should be installed, and you should be redirected to the start of the new onboarding experience.
+
+### Additional enhancements
+
+1) Corrected the media element player initialization for product variation descriptions.
+
+To test:
+
+- Create a product with a variation.
+- Add an audio shortcode to the variation description - `[audio src="audio-source.mp3"]`.
+- View the product page and select the variation.
+- The play bar should be styled as shown below:
+
+![](https://cldup.com/sG5ulqv-u1.png)
+
+Note that if the bar is styled as shown below, something is not working correctly:
+
+![](https://cldup.com/-Qbp2bXCZe.png)
+
 
 # 3.8
 
