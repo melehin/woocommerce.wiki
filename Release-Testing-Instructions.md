@@ -103,6 +103,33 @@ To test:
 
 ![](https://cldup.com/0MecXwjhNf.jpg)
 
+3) Fix rounding issues/inconsistencies between cart page and order placed. 
+
+To test:
+
+Case 1:
+
+- Set tax to 7%, price inclusive of taxes and round at subtotal;
+- Add 2 products with the following prices: $2 and $2.5;
+- Complete order with a quantity 1 of $2 product and quantity 4 of $2.5 product. In the cart the total should be $12.00;
+- Go to edit order in wp-admin. Click to recalculate total (order needs to be in `on hold` order status). Without this fix, the order total will change to $12.01. With this fix, it should stay at $12.00.
+
+Case 2:
+
+- Set tax to 20%, enabled on shipping as well, price inclusive of taxes and round at subtotal;
+- Add a coupon for $5.00 flat cart discount;
+- Add a product with price of $8.99;
+- Add Flat Rate shipping for $7.99;
+- Add the product (step 3), and apply the coupon (step 2) to the cart. Complete the order with Flat Rate shipping selected (after-tax it should be $9.59). The total in the cart should be $13.58;
+- Go to wp-admin to edit the order. Set the status to `on hold` and click to recalculate total. Without this fix, the coupon amount will change to $4.16, but with this fix, the discount should stay at $4.17.
+
+Case 3:
+
+- Set tax to 20%, price inclusive of taxes, and round at subtotal;
+- Add 5 products with the following prices: $498, $99, $248, $44 and $69;
+- Add all these products in the cart and complete the order;
+- On the order received page, without this fix the subtotal amount will be $957.99, but with this fix, it should be correctly set to $958.
+
 # 3.8
 
 ### Product Blocks
