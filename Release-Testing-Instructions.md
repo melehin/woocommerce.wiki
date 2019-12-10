@@ -77,7 +77,7 @@ To test:
 
 ### Additional enhancements
 
-1) Corrected the media element player initialization for product variation descriptions.
+**1) Corrected the media element player initialization for product variation descriptions.**
 
 To test:
 
@@ -92,7 +92,7 @@ Note that if the bar is styled as shown below, something is not working correctl
 
 ![](https://cldup.com/-Qbp2bXCZe.png)
 
-2) The refund of a manually added fee to order now shows the correct amount on the line item.
+**2) The refund of a manually added fee to order now shows the correct amount on the line item.**
 
 To test:
 
@@ -103,7 +103,7 @@ To test:
 
 ![](https://cldup.com/0MecXwjhNf.jpg)
 
-3) Fix rounding issues/inconsistencies between cart page and order placed. 
+**3) Fix rounding issues/inconsistencies between cart page and order placed.**
 
 To test:
 
@@ -129,6 +129,16 @@ Case 3:
 - Add 5 products with the following prices: $498, $99, $248, $44 and $69;
 - Add all these products in the cart and complete the order;
 - On the order received page, without this fix the subtotal amount will be $957.99, but with this fix, it should be correctly set to $958.
+
+**4) Added hover icon on password input fields to briefly toggle input text visibility for browsers.**
+
+To test:
+
+- Logout of WooCommerce site (if logged in);
+- Navigate to `My Account` page;
+- Enter log in details;
+- Hover over the new "eye" visibility icon in the password input field;
+- Make sure you can see the password.
 
 # 3.8
 
