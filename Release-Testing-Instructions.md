@@ -137,7 +137,7 @@ To test:
 - Logout of WooCommerce site (if logged in);
 - Navigate to `My Account` page;
 - Enter log in details;
-- Hover over the new "eye" visibility icon in the password input field;
+- Click on the new "eye" visibility icon in the password input field;
 - Make sure you can see the password.
 
 # 3.8
