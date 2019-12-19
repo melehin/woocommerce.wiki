@@ -29,7 +29,7 @@ To help customers find products, we’ve introduced an initial batch of filterin
 - Filter by Attribute
 - Active Filters
 
-In order to have access to the new Product Blocks, you will need to have WordPress 5.3+ installed or have the latest version of the Gutenberg Editor plugin installed.
+**In order to have access to the new Product Blocks, you will need to have WordPress 5.3+ installed. **
 
 To test, you’ll want to add a new page or post and add each of the new blocks to that page. Some areas to focus on:
 
@@ -57,7 +57,7 @@ If you need more details about recent WooCommerce Blocks changes, visit [WC Bloc
 
 This release adds an a/b test to the setup wizard, which for 10% of users will allow opt-in to the new WooCommerce Admin onboarding experience. This allows us to test our changes, prior to launching for all new users next year.
 
-Note that the new onboarding experience is available on sites running WordPress 5.3+. 
+**Note that the new onboarding experience is available on sites running WordPress 5.3+. **
 
 For users in the test group, the WooCommerce Admin installation step is done before anything else, and the user is redirected to the new onboarding experience after install.
 
