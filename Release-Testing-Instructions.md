@@ -57,6 +57,8 @@ If you need more details about recent WooCommerce Blocks changes, visit [WC Bloc
 
 This release adds an a/b test to the setup wizard, which for 10% of users will allow opt-in to the new WooCommerce Admin onboarding experience. This allows us to test our changes, prior to launching for all new users next year.
 
+Note that the new onboarding experience is available on sites running WordPress 5.3+. 
+
 For users in the test group, the WooCommerce Admin installation step is done before anything else, and the user is redirected to the new onboarding experience after install.
 
 To test:
