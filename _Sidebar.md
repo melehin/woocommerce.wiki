@@ -2,6 +2,7 @@
 - [Set up development environment](https://github.com/woocommerce/woocommerce/wiki/How-to-set-up-WooCommerce-development-environment)
 - [Our Git Flow](https://github.com/woocommerce/woocommerce/wiki/WooCommerce-Git-Flow)
 - [SCSS and JS minification](https://github.com/woocommerce/woocommerce/wiki/Minification-of-SCSS-and-JS)
+- [Naming conventions](https://github.com/woocommerce/woocommerce/wiki/Naming-conventions)
 - [CSS SASS coding guidelines and naming conventions](CSS-SASS-coding-guidelines-and-naming-conventions)
 - [Core Testing Checklist](https://github.com/woocommerce/woocommerce/wiki/Core-Testing-Checklist)
 - [String localisation guidelines](String-localisation-guidelines)
