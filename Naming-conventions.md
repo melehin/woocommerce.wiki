@@ -2,9 +2,12 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 ## Table of Contents
 
-- [Prefixing](#prefixing)
-- [Class names](#class-names)
-  - [Example](#example)
+- [PHP](#php)
+- [JS](#js)
+- [CSS and SASS](#css-and-sass)
+    - [Prefixing](#prefixing)
+    - [Class names](#class-names)
+      - [Example](#example)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
