@@ -162,7 +162,7 @@ To complete the process of enabling Geolocation, it is necessary to configure th
 
 2) Create a MaxMind License Key:
 
-- Now that you have an account on the MaxMind website, you can access the license key section at [https://www.maxmind.com/en/accounts/170766/license-key](https://www.maxmind.com/en/accounts/170766/license-key);
+- Now that you have an account on the MaxMind website, you can access the license key section at `https://www.maxmind.com/en/accounts/{your_account_number}/license-key`;
 - Select `Generate new license key`;
 - Next, fill in the form to generate a license key;
 - Add a description (just as the name of your store);
