@@ -142,6 +142,47 @@ To test:
 - Click on the new "eye" visibility icon in the password input field;
 - Make sure you can see the password.
 
+**5) MaxMind Geolocation Integration (added in WooCommerce 3.9 rc-3).**
+
+To test:
+
+In order to enable geolocation: 
+
+- Navigate to `WooCommerce  > Settings > General`
+- Scroll to `General options`
+- Next to `Default customer address`, choose `Geolocate` or `Geolocate (with page caching support)`
+
+To complete the process of enabling Geolocation, it is necessary to configure the MaxMind Geolocation Integration with a MaxMind License Key:
+
+1) Create an account on MaxMind:
+
+- To create an account on MaxMind Geolocation, navigate to [https://www.maxmind.com/en/geolite2/signup](https://www.maxmind.com/en/geolite2/signup);
+- On the registration page, complete the form with your information such as name and company name. If you are not sure what to choose as `Industry` and `Intended use` fields you can fill as `eCommerce` and `Price localization` respectively;
+- After submitting you’ll get an email in a few minutes with a link to set your password. Click on that link and set a password.
+
+2) Create a MaxMind License Key:
+
+- Now that you have an account on the MaxMind website, you can access the license key section at [https://www.maxmind.com/en/accounts/170766/license-key](https://www.maxmind.com/en/accounts/170766/license-key);
+- Select `Generate new license key`;
+- Next, fill in the form to generate a license key;
+- Add a description (just as the name of your store);
+- Choose `No` next to `Will this key be used for GeoIP Update?`;
+- Select `Confirm`.
+
+You will be presented with a new key. Copy this key straight away as it will be shown only once. 
+
+3) Add MaxMind Geolocation License Key to WooCommerce settings:
+
+- Navigate to `WooCommerce > Settings > Integration > WooCommerce MaxMind Geolocation`;
+- Paste the license key;
+- Select `Save changes`.
+
+Now your WooCommerce store is ready to geolocate customers.
+
+
+***
+
+
 # 3.8
 
 ### Product Blocks
