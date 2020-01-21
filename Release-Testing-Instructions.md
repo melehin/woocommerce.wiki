@@ -47,7 +47,7 @@ Putting all the block together and test:
 
 - Add Columns Block
 - Select the number of columns (for example, 2)
-- You can now add different blicks to each column
+- You can now add different blocks to each column
 - You can add All Products Block to the first column
 - You can add filter blocks to the second column
 
