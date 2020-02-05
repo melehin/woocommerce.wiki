@@ -100,12 +100,12 @@ There are 2 ways to test Action Scheduler. Feel free to pick the one you feel mo
 
 _Basic:_
 
-* Make sure you run WooCommerce 3.9.1 on your site;
-* Set up a [Webhook](https://docs.woocommerce.com/document/webhooks/) delivery URL via [https://webhook.site](https://webhook.site). The URL will be created automatically as soon as you visit the site. Copy the URL to clipboard:
+1) Make sure you run WooCommerce 3.9.1 on your site and don't have WooCommerce Admin plugin installed;
+2) Set up a [Webhook](https://docs.woocommerce.com/document/webhooks/) delivery URL via [https://webhook.site](https://webhook.site). The URL will be created automatically as soon as you visit the site. Copy the URL to clipboard:
 
 ![](https://cldup.com/5XRhermX7w.jpg)
 
-* Create a Webhook in WooCommerce by navigating to `WooCommerce > Settings > Advanced > Webhooks`:
+3) Create a Webhook in WooCommerce by navigating to `WooCommerce > Settings > Advanced > Webhooks`:
 
 - Name: `Action Scheduler Test Webhook`
 - Status: `Active`
@@ -119,26 +119,28 @@ Your Webhook data should look as follows:
 
 ![](https://cldup.com/-hACKvwfrG.jpg)
 
-* Next, navigate to any order on your site and change order status. For example, from `processing` to `completed`;
-* The hook should be fired off which can be checked on the `https://webhook.site`:
+4) Next, navigate to any order on your site and change order status. For example, from `processing` to `completed`;
+5) The hook should be fired off which can be checked on the `https://webhook.site`:
 
 ![](https://cldup.com/Fhieu1lP_o.jpg)
 
-* Check error logs by navigating to `WooCommerce / Status / Logs` and selecting `webhooks delivery` log in the dropdown field. Verify that your hook firing was logged and that there are no errors:
+6) Check error logs by navigating to `WooCommerce / Status / Logs` and selecting `webhooks delivery` log in the dropdown field. Verify that your hook firing was logged and that there are no errors:
 
 ![](https://cldup.com/0y_dujaamO.jpg)
 
-* Update WooCommerce to beta version 4.0 and repeat the steps above starting from updating order status (you can use the same webhook);
+7) Update WooCommerce to beta version 4.0 and repeat the steps 4-6 (you can use the same webhook);
 
-* Make sure the hook fires and that there are no errors in the logs. 
+8) Make sure the hook fires and that there are no errors in the logs. 
 
 _Advanced:_
 
-* For a more thorough testing, generate a lot of orders, install WooCommerce Admin Plugin and start processing data (Analytics > Settings).
-* While processing data, perform the upgrade to WooCommerce 4.0 (which includes Action Scheduler 3.0).
-* There should be no errors in the logs, there should be no scheduled actions in the wp_posts db table (`SELECT count(ID) FROM wp_posts WHERE post_type='scheduled-action')
+* For more thorough testing, generate a lot of orders. You can use [WC Smooth Generator](https://github.com/woocommerce/wc-smooth-generator) to create fake customers, products, and orders.
 
- If you want to test with a large amount of orders you can use [WC Smooth Generator](https://github.com/woocommerce/wc-smooth-generator) to create fake customers, products and orders.
+* Repeat steps 1-3 from _Basic_ testing instructions;
+* Install [WooCommerce Admin](https://wordpress.org/plugins/woocommerce-admin/) plugin and start processing data by navigating to `Analytics > Settings`:
+* While the data is being processed, update WooCommerce to beta version 4.0;
+* Check the logs after the data is done processing. There should be no errors in the logs. 
+
 
 **Action Scheduler Additional Testing Scenario** 
 
