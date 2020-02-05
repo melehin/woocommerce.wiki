@@ -157,7 +157,7 @@ Verify that the country / region label is shown in the following instances:
 * Checkout
 * Admin order view
 * Setup Wizard
-
+![](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions)
 
 # 3.9
 
