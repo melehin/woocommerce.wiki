@@ -33,6 +33,16 @@ As we are merging all of the existing WooCommerce Admin functionality you may wa
   * Navigate to WooCommerce / Dashboard;
   * Go through each step to set up the store - make sure you can complete each step successfully. 
 
+* _Analytics:_
+
+There is a brand new section with all kinds of analytics available. Please check a couple of reports to make sure they match what you expect. For example, you can check how many orders you received in February via `Analytics / Orders` (note that amounts shown are `net`):
+
+![](https://cldup.com/JWeGSBbGPn.jpg)
+
+And compare it to what you see on the `All Orders` view via `WooCommerce / Orders`. Note that in order to compare net amounts, you'd need to open each order on the page:
+
+![](https://cldup.com/-wFf6B3Jh4.jpg)
+
 * _Inbox:_
   * Navigate to WooCommerce / Dashboard;
   * Click on “Inbox” on the panel in the top right corner;
