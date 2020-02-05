@@ -9,6 +9,156 @@
 
 This document contains all the testing instructions for new features and enhancement that are added to each new release. Bugfix testing instructions will remain part of each PR only.
 
+# 4.0
+
+WooCommerce 4.0 includes 3 main features
+- WooCommerce Admin
+- Action Scheduler 3.0
+- New Onboarding Experience
+
+It also contains several bug fixes and enhancements that we would like to be tested as well.
+
+### WooCommerce Admin
+
+The new version of [WooCommerce Admin plugin is included in this release](https://woocommerce.wordpress.com/2020/01/31/woocommerce-4-0-is-coming/). WooCommerce Admin is a new JavaScript-driven interface for managing your WooCommerce stores that is focusing on creating new and improved reports, and a dashboard to monitor all the important key metrics of your site.
+
+To test you will need to have WordPress 5.3+. Store running older versions of WordPress will have WooCommerce Admin automatically disabled. 
+
+As we are merging all of the existing WooCommerce Admin functionality you may want to test all areas of it including
+
+* _WooCommerce / Dashboard:_
+  * Navigate to WooCommerce / Dashboard;
+  * Go through each step to set up the store - make sure you can complete each step successfully. 
+
+* _Inbox:_
+  * Navigate to WooCommerce / Dashboard;
+  * Click on “Inbox” on the panel in the top right corner;
+  * Go through each option available via Inbox - make sure you can complete each step successfully. 
+
+* _Orders:_
+  * Navigate to WooCommerce / Dashboard;
+  * Click on “Orders” on the panel in the top right corner;
+  * Proceed through actions available on the orders - such as “Begin fulfillment”;
+  * Make sure you can complete each step successfully. 
+
+* _Stock:_
+  * Navigate to WooCommerce / Dashboard;
+  * Click on “Stock” on the panel in the top right corner;
+  * Update stock of several products;
+  * Navigate to each of the products individually to make sure that stock was updated. 
+
+* _Reviews:_
+  * Leave reviews on several products on your site;
+  * Navigate to WooCommerce / Dashboard;
+  * Click on “Reviews” on the panel in the top right corner;
+  * Proceed through the options available such as “Manage” review;
+  * Make sure you can complete each step successfully. 
+
+**WooCommerce Admin Additional Testing Scenarios** 
+
+The above testing assumes a clean install of WooCommerce (no prior WooCommerce Admin plugin present).
+In addition you may also want to try the same testing when there has been WooCommerce Admin plugin present such as the following scenarios;
+
+* WooCommerce Admin plugin installed but not activated.
+  * Install WooCommerce 4.0
+  * WooCommerce Admin functionality that is installed from WooCommerce 4.0 will be active
+* WooCommerce Admin plugin installed and activated.
+  * Install WooCommerce 4.0
+  * WooCommerce Admin functionality from the existing plugin will be take precedence
+* WooCommerce Admin plugin installed, activated and then deactivated and uninstalled 
+  * Install WooCommerce 4.0
+  * Previous database tables for WooCommerce Admin should not be dropped and WooCommerce Admin functionality that is installed from WooCommerce 4.0 will be active.
+
+### Action Scheduler 3.0
+
+In this release there is an upgrade of Action Scheduler library to [Action Scheduler 3.0](https://woocommerce.wordpress.com/2020/01/08/action-scheduler-3-0/). This upgrade is a new, more performant version of Action Scheduler which utilizes custom tables to provide a good experience even on stores with large volumes of orders and posts in the database. This should considerably reduce the load on the standard WordPress database tables while enabling advanced analytics to run even on large stores.
+
+The main thing we want to test is that everything keeps working as usual after the upgrade. The steps below outline the preparation before testing and what to look out for after upgrading. 
+
+* Before installing WooCommerce 4.0 use an existing stable version of WooCommerce such as 3.91 (which uses Action Scheduler 2.2.5). If you want to test with a large amount of orders you can use [WC Smooth Generator](https://github.com/woocommerce/wc-smooth-generator) to create fake customers, products and orders.
+* For lightweight testing, set up a WC hook:
+* Get a new hook URL e.g via https://webhook.site
+* Create a web hook in WC > Settings > Advanced > Webhooks, e.g. link it to order update URL from previous step
+* Try to update any order, the hook should be fired off, which can be checked in scheduled actions and at the webhook.site as well.
+* For a more thorough testing, generate a lot of orders, install WooCommerce Admin Plugin and start processing data (Analytics > Settings).
+* While processing data, perform the upgrade to WooCommerce 4.0 (which includes Action Scheduler 3.0).
+* There should be no errors in the logs, there should be no scheduled actions in the wp_posts db table (`SELECT count(ID) FROM wp_posts WHERE post_type='scheduled-action')
+
+
+**Action Scheduler Additional Testing Scenario** 
+
+If you have plugins on your site that use Action Scheduler - For example Subscriptions - you can also test as follows.
+
+* Stage 1: Before you upgrade to WooCommerce 4.0 for testing Action Scheduler prepare your site.
+  * Take a backup of your database (AS 3.0 migrates data to custom tables, **this can not be undone**, you’ll need to restore a backup to downgrade).
+  * Go to Tools > Action Scheduler
+  * Take a screenshot of the action status counts at the top of the page. 
+  * (optional): Run the SQL query below to find the number of actions with each hook:
+```SELECT post_title, COUNT(*) as action_count
+FROM wp_posts
+WHERE post_type = 'scheduled-action'
+GROUP BY post_title
+ORDER BY action_count DESC;
+```
+
+* Stage 2: After Upgrade to WooCommerce 4.0
+  * (Make sure you completed the preparation steps in Stage 1 above before upgrading)
+  * Continue to work with your site like normal
+  * Keep an eye on your error log
+  * Report any notices, errors or other issues.
+
+* Stage 3: Verify Migration
+Action Scheduler 3.0 will migrate all data either when that data is accessed (JIT migration) or via scheduled actions in the background (using Action Scheduler of course). After a few minutes or hours, depending on the number of actions on your site, all data should be migrated to custom tables.
+To verify migration:
+  * Complete Stage 1 & 2
+  * Go to Tools > Action Scheduler
+  * Take a screenshot of the action status counts at the top of the page.
+  * Verify the counts match the status counts taken in Stage 1 (the Completed counts should be higher, because some actions will have been completed to run the migration).
+  * (optional): Run the SQL query below to find the number of actions with each hook and compare this to the counts found in stage 1:
+```
+SELECT hook, COUNT(*) as action_count
+FROM wp_actionscheduler_actions
+GROUP BY hook
+ORDER BY action_count DESC;
+```
+  * Report any large discrepancies between action counts before and after migration (as this indicates something didn’t go right). Also check if any notices or errors are logged to your PHP error logs.
+
+See here [for additional help with migrating to Action Scheduler if you use WooCommerce Subscriptions plugin](https://docs.woocommerce.com/document/subscriptions/whats-new-in-subscriptions-3-0/)
+
+
+### New Onboarding Experience
+
+This release adds an a/b test to the setup wizard, which for 50% of users will allow opt-in to the new WooCommerce Admin onboarding experience. This allows us to test our changes, prior to launching for all new users next year.
+
+**Note that the new onboarding experience is available on sites running WordPress 5.3+.**
+
+For users in the test group, the WooCommerce Admin installation step is done before anything else, and the user is redirected to the new onboarding experience after install.
+
+To test:
+
+- Go to `/wp-admin/admin.php?page=wc-setup` and try your luck with the a/b test logic. If you are part of the 50% that gets selected for the `a` (control) old version, you should just see the normal setup wizard with no changes as shown below:
+
+![](https://cldup.com/jhDZMAPt6C.png)
+
+- Update the `woocommerce_setup_ab_wc_admin_onboarding` option in your database to `b` to enable new onboarding experience. The easiest way to do that is by using the snippet that you can find [here](https://gist.github.com/justinshreve/6e945dcb4714134156aba1b3c7f086cf). You can implement the snippet using the [Code Snippets](https://en-gb.wordpress.org/plugins/code-snippets/) plugin;
+- Go back to `/wp-admin/admin.php?page=wc-setup` - you should now see the new onboarding prompt screen that looks like this:
+
+![](https://cldup.com/5xcXhWbGs5.png)
+
+- Test the continue/skip link and make sure you can use the normal setup wizard;
+- Go back to `/wp-admin/admin.php?page=wc-setup` once again, and click `Yes Please`;
+- WooCommerce Admin should be installed, and you should be redirected to the start of the new onboarding experience.
+
+### Additional enhancements
+
+**1) Updated “Country” Label to “Country / Region”.**
+To test:
+Verify that the country / region label is shown in the following instances:
+* Checkout
+* Admin order view
+* Setup Wizard
+
+
 # 3.9
 
 ### Product Blocks
