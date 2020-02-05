@@ -27,7 +27,7 @@ The new version of [WooCommerce Admin plugin is included in this release](https:
 
 This testing assumes upgrading WooCommerce to version 4.0 on the existing site with no WooCommerce Admin plugin installed.
 
-As the WooCommerce Admin plugin is now included in WooCommerce 4.0 you should no longer see a prompt to install it in WP Admin:
+As the WooCommerce Admin plugin is now included in WooCommerce 4.0 you should no longer see a prompt to install it in WP Admin. This prompt usually appears at the top of WP-Admin on any WooCommerce page:
 
 ![](https://cldup.com/6NesXLmN5l.png)
 
@@ -89,18 +89,56 @@ Your site may not have any notices (not all the sites do at any given moment) bu
 
 ### Action Scheduler 3.0
 
-In this release there is an upgrade of Action Scheduler library to [Action Scheduler 3.0](https://woocommerce.wordpress.com/2020/01/08/action-scheduler-3-0/). This upgrade is a new, more performant version of Action Scheduler which utilizes custom tables to provide a good experience even on stores with large volumes of orders and posts in the database. This should considerably reduce the load on the standard WordPress database tables while enabling advanced analytics to run even on large stores.
+In this release, there is an upgrade of the Action Scheduler library to [Action Scheduler 3.0](https://woocommerce.wordpress.com/2020/01/08/action-scheduler-3-0/). This upgrade is a new, more performant version of Action Scheduler which utilizes custom tables to provide a good experience even on stores with large volumes of orders and posts in the database. This should considerably reduce the load on the standard WordPress database tables while enabling advanced analytics to run even on large stores.
 
-The main thing we want to test is that everything keeps working as usual after the upgrade. The steps below outline the preparation before testing and what to look out for after upgrading. 
+The main thing we want to test is that everything keeps working as usual after the upgrade. 
 
-* Before installing WooCommerce 4.0 use an existing stable version of WooCommerce such as 3.9.1 (which uses Action Scheduler 2.2.5). If you want to test with a large amount of orders you can use [WC Smooth Generator](https://github.com/woocommerce/wc-smooth-generator) to create fake customers, products and orders.
-* Set up a WC hook URL e.g via https://webhook.site
-* Create a web hook in WC > Settings > Advanced > Webhooks, e.g. link it to order update URL from previous step
-* Try to update any order, the hook should be fired off, which can be checked in scheduled actions and at the webhook.site as well.
+There are 2 ways to test Action Scheduler. Feel free to pick the one you feel more comfortable with:
+
+* Basic
+* Advanced
+
+_Basic:_
+
+* Make sure you run WooCommerce 3.9.1 on your site;
+* Set up a [Webhook](https://docs.woocommerce.com/document/webhooks/) delivery URL via [https://webhook.site](https://webhook.site). The URL will be created automatically as soon as you visit the site. Copy the URL to clipboard:
+
+![](https://cldup.com/5XRhermX7w.jpg)
+
+* Create a Webhook in WooCommerce by navigating to `WooCommerce > Settings > Advanced > Webhooks`:
+
+- Name: `Action Scheduler Test Webhook`
+- Status: `Active`
+- Topic: `Order updated`
+- Delivery URL: paste the URL you copied in the previous step on `https://webhook.site`
+- Secret: `test`
+- API Version: `WP REST API Integration v3`
+- Save
+
+Your Webhook data should look as follows:
+
+![](https://cldup.com/-hACKvwfrG.jpg)
+
+* Next, navigate to any order on your site and change order status. For example, from `processing` to `completed`;
+* The hook should be fired off which can be checked on the `https://webhook.site`:
+
+![](https://cldup.com/Fhieu1lP_o.jpg)
+
+* Check error logs by navigating to `WooCommerce / Status / Logs` and selecting `webhooks delivery` log in the dropdown field. Verify that your hook firing was logged and that there are no errors:
+
+![](https://cldup.com/0y_dujaamO.jpg)
+
+* Update WooCommerce to beta version 4.0 and repeat the steps above starting from updating order status (you can use the same webhook);
+
+* Make sure the hook fires and that there are no errors in the logs. 
+
+_Advanced:_
+
 * For a more thorough testing, generate a lot of orders, install WooCommerce Admin Plugin and start processing data (Analytics > Settings).
 * While processing data, perform the upgrade to WooCommerce 4.0 (which includes Action Scheduler 3.0).
 * There should be no errors in the logs, there should be no scheduled actions in the wp_posts db table (`SELECT count(ID) FROM wp_posts WHERE post_type='scheduled-action')
 
+ If you want to test with a large amount of orders you can use [WC Smooth Generator](https://github.com/woocommerce/wc-smooth-generator) to create fake customers, products and orders.
 
 **Action Scheduler Additional Testing Scenario** 
 
