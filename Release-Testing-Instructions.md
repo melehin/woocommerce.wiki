@@ -27,7 +27,7 @@ The new version of [WooCommerce Admin plugin is included in this release](https:
 
 This testing assumes upgrading WooCommerce to version 4.0 on the existing site with no WooCommerce Admin plugin installed.
 
-As we are merging all of the existing WooCommerce Admin functionality you may want to test all areas of it including
+As we are merging all of the existing WooCommerce Admin functionality you may want to test all areas of it including:
 
 * _WooCommerce / Dashboard:_
   * Navigate to WooCommerce / Dashboard;
