@@ -51,7 +51,7 @@ And compare it to what you see on the `All Orders` view via `WooCommerce / Order
   * Click on “Inbox” on the panel in the top right corner;
   * Go through each option available via Inbox - make sure you can complete each step successfully:
 
-![](https://cldup.com/rQX7nqokUW.jpg)
+![](https://cldup.com/25XCwxxrPk.jpg)
 
 * _Orders:_
   * Navigate to WooCommerce / Dashboard;
