@@ -31,7 +31,10 @@ As we are merging all of the existing WooCommerce Admin functionality you may wa
 
 * _WooCommerce / Dashboard:_
   * Navigate to WooCommerce / Dashboard;
-  * Go through each step to set up the store - make sure you can complete each step successfully. 
+  * Go through each step to set up the store - make sure you can complete each step successfully:
+
+![](https://cldup.com/e6KEBk-zeO.jpg)
+
 
 * _Analytics:_
 
