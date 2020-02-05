@@ -2,6 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 ## Table of Contents
 
+- [4.0](#39)
 - [3.9](#39)
 - [3.8](#38)
 
@@ -22,7 +23,9 @@ It also contains several bug fixes and enhancements that we would like to be tes
 
 The new version of [WooCommerce Admin plugin is included in this release](https://woocommerce.wordpress.com/2020/01/31/woocommerce-4-0-is-coming/). WooCommerce Admin is a new JavaScript-driven interface for managing your WooCommerce stores that is focusing on creating new and improved reports, and a dashboard to monitor all the important key metrics of your site.
 
-To test you will need to have WordPress 5.3+. Store running older versions of WordPress will have WooCommerce Admin automatically disabled. 
+**To test you will need to have WordPress 5.3+. Store running older versions of WordPress will have WooCommerce Admin automatically disabled. **
+
+This testing assumes upgrading WooCommerce to version 4.0 on existing site with no WooCommerce Admin plugin installed.
 
 As we are merging all of the existing WooCommerce Admin functionality you may want to test all areas of it including
 
@@ -54,30 +57,14 @@ As we are merging all of the existing WooCommerce Admin functionality you may wa
   * Proceed through the options available such as “Manage” review;
   * Make sure you can complete each step successfully. 
 
-**WooCommerce Admin Additional Testing Scenarios** 
-
-The above testing assumes a clean install of WooCommerce (no prior WooCommerce Admin plugin present).
-In addition you may also want to try the same testing when there has been WooCommerce Admin plugin present such as the following scenarios;
-
-* WooCommerce Admin plugin installed but not activated.
-  * Install WooCommerce 4.0
-  * WooCommerce Admin functionality that is installed from WooCommerce 4.0 will be active
-* WooCommerce Admin plugin installed and activated.
-  * Install WooCommerce 4.0
-  * WooCommerce Admin functionality from the existing plugin will be take precedence
-* WooCommerce Admin plugin installed, activated and then deactivated and uninstalled 
-  * Install WooCommerce 4.0
-  * Previous database tables for WooCommerce Admin should not be dropped and WooCommerce Admin functionality that is installed from WooCommerce 4.0 will be active.
-
 ### Action Scheduler 3.0
 
 In this release there is an upgrade of Action Scheduler library to [Action Scheduler 3.0](https://woocommerce.wordpress.com/2020/01/08/action-scheduler-3-0/). This upgrade is a new, more performant version of Action Scheduler which utilizes custom tables to provide a good experience even on stores with large volumes of orders and posts in the database. This should considerably reduce the load on the standard WordPress database tables while enabling advanced analytics to run even on large stores.
 
 The main thing we want to test is that everything keeps working as usual after the upgrade. The steps below outline the preparation before testing and what to look out for after upgrading. 
 
-* Before installing WooCommerce 4.0 use an existing stable version of WooCommerce such as 3.91 (which uses Action Scheduler 2.2.5). If you want to test with a large amount of orders you can use [WC Smooth Generator](https://github.com/woocommerce/wc-smooth-generator) to create fake customers, products and orders.
-* For lightweight testing, set up a WC hook:
-* Get a new hook URL e.g via https://webhook.site
+* Before installing WooCommerce 4.0 use an existing stable version of WooCommerce such as 3.9.1 (which uses Action Scheduler 2.2.5). If you want to test with a large amount of orders you can use [WC Smooth Generator](https://github.com/woocommerce/wc-smooth-generator) to create fake customers, products and orders.
+* Set up a WC hook URL e.g via https://webhook.site
 * Create a web hook in WC > Settings > Advanced > Webhooks, e.g. link it to order update URL from previous step
 * Try to update any order, the hook should be fired off, which can be checked in scheduled actions and at the webhook.site as well.
 * For a more thorough testing, generate a lot of orders, install WooCommerce Admin Plugin and start processing data (Analytics > Settings).
