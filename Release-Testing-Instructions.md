@@ -72,6 +72,17 @@ And compare it to what you see on the `All Orders` view via `WooCommerce / Order
   * Proceed through the options available such as “Manage” review;
   * Make sure you can complete each step successfully. 
 
+* _Notices:_
+  
+Your site may not have any notices (not all the sites do at any given moment) but if it does, you can test them as follows:
+
+  * Navigate to WooCommerce / Dashboard;
+  * Click on “Notices” on the panel in the top right corner;
+  * Make sure that notices get displayed. It could a notice letting you know that your site needs a Database update, for example:
+
+![](https://cldup.com/stxFu6UBt7.jpg)
+ 
+
 ### Action Scheduler 3.0
 
 In this release there is an upgrade of Action Scheduler library to [Action Scheduler 3.0](https://woocommerce.wordpress.com/2020/01/08/action-scheduler-3-0/). This upgrade is a new, more performant version of Action Scheduler which utilizes custom tables to provide a good experience even on stores with large volumes of orders and posts in the database. This should considerably reduce the load on the standard WordPress database tables while enabling advanced analytics to run even on large stores.
