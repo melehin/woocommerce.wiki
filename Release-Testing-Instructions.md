@@ -27,7 +27,8 @@ The new version of [WooCommerce Admin plugin is included in this release](https:
 
 This testing assumes upgrading WooCommerce to version 4.0 on the existing site with no WooCommerce Admin plugin installed.
 
-As the WooCommerce Admin plugin is now included in WooCommerce 4.0 you should no longer see a prompt to install it in WP Admin
+As the WooCommerce Admin plugin is now included in WooCommerce 4.0 you should no longer see a prompt to install it in WP Admin:
+
 ![](https://cldup.com/6NesXLmN5l.png)
 
 As we are merging all of the existing WooCommerce Admin functionality you may want to test all areas of it including:
