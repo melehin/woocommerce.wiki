@@ -33,7 +33,7 @@ As the WooCommerce Admin plugin is now included in WooCommerce 4.0 you should no
 As we are merging all of the existing WooCommerce Admin functionality you may want to test all areas of it including:
 
 * _WooCommerce / Dashboard:_
-  * Navigate to WooCommerce / Dashboard;
+  * Navigate to `WooCommerce / Dashboard`;
   * Go through each step to set up the store - make sure you can complete each step successfully:
 
 ![](https://cldup.com/e6KEBk-zeO.jpg)
@@ -50,9 +50,9 @@ And compare it to what you see on the `All Orders` view via `WooCommerce / Order
 ![](https://cldup.com/-wFf6B3Jh4.jpg)
 
 * _Inbox:_
-  * Navigate to WooCommerce / Dashboard;
-  * Click on “Inbox” on the panel in the top right corner;
-  * Go through each option available via Inbox - make sure you can complete each step successfully:
+  * Navigate to `WooCommerce / Dashboard`;
+  * Click on `Inbox` on the panel in the top right corner;
+  * Go through each option available via `Inbox` - make sure you can complete each step successfully:
 
 ![](https://cldup.com/25XCwxxrPk.jpg)
 
