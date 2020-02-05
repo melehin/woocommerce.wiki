@@ -138,6 +138,9 @@ _Advanced:_
 
 * Repeat steps 1-3 from _Basic_ testing instructions;
 * Install [WooCommerce Admin](https://wordpress.org/plugins/woocommerce-admin/) plugin and start processing data by navigating to `Analytics > Settings`:
+
+![](https://cldup.com/KuAs_fYAm2.jpg)
+
 * While the data is being processed, update WooCommerce to beta version 4.0;
 * Check the logs after the data is done processing. There should be no errors in the logs. 
 
