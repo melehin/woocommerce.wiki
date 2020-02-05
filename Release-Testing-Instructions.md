@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 ## Table of Contents
 
-- [4.0](#39)
+- [4.0](#40)
 - [3.9](#39)
 - [3.8](#38)
 
@@ -23,9 +23,9 @@ It also contains several bug fixes and enhancements that we would like to be tes
 
 The new version of [WooCommerce Admin plugin is included in this release](https://woocommerce.wordpress.com/2020/01/31/woocommerce-4-0-is-coming/). WooCommerce Admin is a new JavaScript-driven interface for managing your WooCommerce stores that is focusing on creating new and improved reports, and a dashboard to monitor all the important key metrics of your site.
 
-**To test you will need to have WordPress 5.3+. Store running older versions of WordPress will have WooCommerce Admin automatically disabled. **
+**To test you will need to have WordPress 5.3+. Store running older versions of WordPress will have WooCommerce Admin automatically disabled.**
 
-This testing assumes upgrading WooCommerce to version 4.0 on existing site with no WooCommerce Admin plugin installed.
+This testing assumes upgrading WooCommerce to version 4.0 on the existing site with no WooCommerce Admin plugin installed.
 
 As we are merging all of the existing WooCommerce Admin functionality you may want to test all areas of it including
 
