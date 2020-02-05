@@ -147,7 +147,7 @@ _Advanced:_
 
 **Action Scheduler Additional Testing Scenario** 
 
-If you have plugins on your site that use Action Scheduler - For example Subscriptions - you can also test as follows.
+If you have plugins on your site that use Action Scheduler - for example, WooCommerce Subscriptions - you can also test as follows.
 
 * Stage 1: Before you upgrade to WooCommerce 4.0 for testing Action Scheduler prepare your site.
   * Take a backup of your database (AS 3.0 migrates data to custom tables, **this can not be undone**, you’ll need to restore a backup to downgrade).
@@ -207,7 +207,8 @@ To test:
 
 - Test the continue/skip link and make sure you can use the normal setup wizard;
 - Go back to `/wp-admin/admin.php?page=wc-setup` once again, and click `Yes Please`;
-- WooCommerce Admin should be installed, and you should be redirected to the start of the new onboarding experience.
+- You should be redirected to the start of the new onboarding experience;
+- Go through the new Setup Wizard and make sure you can complete all the steps successfully. 
 
 ### Additional enhancements
 
