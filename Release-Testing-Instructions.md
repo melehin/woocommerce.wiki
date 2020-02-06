@@ -212,6 +212,8 @@ To test:
 
 ### Additional enhancements
 
+In addition to the above, we have also included the following user-facing enhancements and bug fixes in WooCommerce 4.0:
+
 **1) Updated “Country” Label to “Country / Region”.**
 To test:
 Verify that the country / region label is shown in the following instances:
