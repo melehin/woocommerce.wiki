@@ -149,39 +149,54 @@ _Advanced:_
 
 If you have plugins on your site that use Action Scheduler, for example, [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) that generates many scheduled actions, you can also test as follows.
 
-* Stage 1: Before you upgrade to WooCommerce 4.0 for testing Action Scheduler prepare your site.
-  * Take a backup of your database (AS 3.0 migrates data to custom tables, **this can not be undone**, you’ll need to restore a backup to downgrade).
-  * Go to Tools > Action Scheduler
-  * Take a screenshot of the action status counts at the top of the page. 
-  * (optional): Run the SQL query below to find the number of actions with each hook:
-```SELECT post_title, COUNT(*) as action_count
+Testing is easy for the most part - it's just a matter of updating WooCommerce to 4.0 and keep working as usual.
+
+**What to Test:**
+
+**Stage 1: Prepare you site:**
+
+- Take a backup of your database (AS 3.0 migrates data to custom tables, this can not be undone, you'll need to restore a backup to downgrade)
+- Go to `Tools > Scheduled Actions`
+- Take a screenshot of the action status counts at the top of the page. Example screenshot: 
+
+![](https://cldup.com/0E1U0OavEM.png)
+
+- (optional): Run the SQL query below to find the number of actions with each hook:
+```
+SELECT post_title, COUNT(*) as action_count
 FROM wp_posts
 WHERE post_type = 'scheduled-action'
 GROUP BY post_title
 ORDER BY action_count DESC;
 ```
 
-* Stage 2: After Upgrade to WooCommerce 4.0
-  * (Make sure you completed the preparation steps in Stage 1 above before upgrading)
-  * Continue to work with your site like normal
-  * Keep an eye on your error log
-  * Report any notices, errors or other issues.
+**Stage 2: Update WooCommerce to 4.0 beta:**
 
-* Stage 3: Verify Migration
+- Complete Stage 1
+- Update WooCommerce to 4.0 beta using [WooCommerce Beta Tester plugin](https://wordpress.org/plugins/woocommerce-beta-tester/)
+- Continue to work with your site as you usually do
+- Keep an eye on your error log
+- Report any notices, errors or other issues.
+
+**Stage 3: Verify Migration:**
+
 Action Scheduler 3.0 will migrate all data either when that data is accessed (JIT migration) or via scheduled actions in the background (using Action Scheduler of course). After a few minutes or hours, depending on the number of actions on your site, all data should be migrated to custom tables.
-To verify migration:
-  * Complete Stage 1 & 2
-  * Go to Tools > Action Scheduler
-  * Take a screenshot of the action status counts at the top of the page.
-  * Verify the counts match the status counts taken in Stage 1 (the Completed counts should be higher, because some actions will have been completed to run the migration).
-  * (optional): Run the SQL query below to find the number of actions with each hook and compare this to the counts found in stage 1:
+
+**To verify migration:**
+
+- Complete Stage 1 & 2
+- Go to `Tools > Scheduled Actions`
+- Take a screenshot of the action status counts at the top of the page.
+- Verify the counts match the status counts taken in Stage 1 (the `Completed` counts should be higher, because some actions will have been completed to run the migration).
+- (optional): Run the SQL query below to find the number of actions with each hook and compare this to the counts found in stage 1:
 ```
 SELECT hook, COUNT(*) as action_count
 FROM wp_actionscheduler_actions
 GROUP BY hook
 ORDER BY action_count DESC;
 ```
-  * Report any large discrepancies between action counts before and after migration (as this indicates something didn’t go right). Also check if any notices or errors are logged to your PHP error logs.
+
+Report any large discrepancies between action counts before and after the migration (as this indicates something didn’t go right). Also, check if any notices or errors are logged to your PHP error logs.
 
 See here [for additional help with migrating to Action Scheduler if you use WooCommerce Subscriptions plugin](https://docs.woocommerce.com/document/subscriptions/whats-new-in-subscriptions-3-0/)
 
