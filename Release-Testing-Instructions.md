@@ -184,7 +184,7 @@ Action Scheduler 3.0 will migrate all data either when that data is accessed (JI
 
 **To verify migration:**
 
-- Complete Stage 1 & 2
+- Complete Stages 1 & 2
 - Go to `Tools > Scheduled Actions`
 - Take a screenshot of the action status counts at the top of the page.
 - Verify the counts match the status counts taken in Stage 1 (the `Completed` counts should be higher, because some actions will have been completed to run the migration).
@@ -199,6 +199,50 @@ ORDER BY action_count DESC;
 Report any large discrepancies between action counts before and after the migration (as this indicates something didn’t go right). Also, check if any notices or errors are logged to your PHP error logs.
 
 See here [for additional help with migrating to Action Scheduler if you use WooCommerce Subscriptions plugin](https://docs.woocommerce.com/document/subscriptions/whats-new-in-subscriptions-3-0/)
+
+**Advanced Testing**
+
+Because Action Scheduler is designed to run in the background, the above passive testing on a number of different sites and server configurations is the most important thing. You can also help actively test the functionality outlined below.
+
+**Run migration via WP CLI:**
+
+A WP CLI command is provided for processing large data migrations. This can be tested with the following steps:
+
+- Complete Stages 1 & 2
+- Run the command `wp action-scheduler migrate`
+- Wait for migration to complete
+- Confirm the migration command is no longer available via `wp help`
+- Report any notices, errors or other issues.
+
+**Manually Run an Action:**
+
+- Complete Stages 1 & 2
+- Go to `Tools > Scheduled Actions`
+- Click `Run` on any action
+- Confirm the action transitioned to completed status
+- Repeat with another action
+
+**Test Recurring Actions:**
+
+Action Scheduler 3.0.0 fixes interval and Cron schedules for recurring actions. These were broken prior to 3.0.0 and therefore, are not actively used by any plugins using the library.
+
+To test recurring actions are working with 3.0.0, before completing Stages 1 & 2 & 3:
+
+- Create a recurring action or actions using [this plugin](https://github.com/woocommerce/action-scheduler-test-data-generator), or by manually calling [as_schedule_cron_action()](https://actionscheduler.org/api/#function-reference--as_schedule_cron_action) or [as_schedule_recurring_action()](https://actionscheduler.org/api/#function-reference--as_schedule_recurring_action).
+- Complete Stages 1 & 2 & 3
+- Confirm the recurring actions migrated correctly
+- Confirm the recurring actions run correctly
+- Confirm after being run, the recurring actions are rescheduled for the correct time on the correct schedule
+- Report any notices, errors or other issues.
+
+**What to report?**
+
+We are primarily looking for:
+
+- large discrepancies between action count before and after the migration (as this indicates something didn't go right)
+- notices or errors logged to your PHP error logs
+- a halting of scheduled actions processing (evidenced by having scheduled actions in the past)
+- other odd behavior was seen after updating to Action Scheduler
 
 
 ### New Onboarding Experience
