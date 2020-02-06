@@ -145,9 +145,9 @@ _Advanced:_
 * Check the logs after the data is done processing. There should be no errors in the logs. 
 
 
-**Action Scheduler Additional Testing Scenario** 
+**Testing Action Scheduler compatibility with other plugins that utilize Action Scheduler functionality** 
 
-If you have plugins on your site that use Action Scheduler - for example, WooCommerce Subscriptions - you can also test as follows.
+If you have plugins on your site that use Action Scheduler, for example, [WooCommerce Subscriptions](https://woocommerce.com/products/woocommerce-subscriptions/) that generates many scheduled actions, you can also test as follows.
 
 * Stage 1: Before you upgrade to WooCommerce 4.0 for testing Action Scheduler prepare your site.
   * Take a backup of your database (AS 3.0 migrates data to custom tables, **this can not be undone**, you’ll need to restore a backup to downgrade).
