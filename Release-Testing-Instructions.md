@@ -335,6 +335,20 @@ To test:
 
 ![](https://cldup.com/MniPwRmFwq.png)
 
+**4) Old Setup Wizard shipping setup verification logic correction:**
+
+To test:
+
+- Set up a new site or remove your shipping set up on an existing site by removing shipping methods and zones via `WooCommerce / Settings / Shipping / Shipping zones`;
+- Start the Setup Wizard. If you are testing on the new site and presented with the window that reads `Get your store up and running more quickly with our new and improved setup experience`, select `Continue with the old setup wizard`. If you are testing on the existing site, you can append `admin.php?page=wc-setup` to your site's URL to start the Setup Wizard. Your final URL should look as follows: `https://my-test-site.com/wp-admin/admin.php?page=wc-setup` - proceed with the old Setup Wizard by selecting `Continue with the old setup wizard` option. 
+- On the `Shipping` setup step, select `Free Shipping` for the local shipping zone;
+- Next, disable the toggle next to `Locations not covered by your other zones`. Your setup should look as follows:
+
+![](https://cldup.com/L_7heJibg3.jpg)
+
+- Click on the `Continue` button;
+- You should be able to continue with Setup Wizard. 
+
 # 3.9
 
 ### Product Blocks
