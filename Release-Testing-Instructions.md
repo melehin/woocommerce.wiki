@@ -281,6 +281,24 @@ Verify that the country / region label is shown in the following instances:
 * Setup Wizard
 ![](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions)
 
+**2) Changed the shipping options to not calculate until shipping address details are provided**
+To test:
+* Navigate to `WooCommerce / Settings / General` and make sure `Store Address` is filled out with a test location of your choice and `Default customer location` is set to `No location by default`.
+![](https://cldup.com/sQ1gWuPZXT.png)
+* Navigate to `WooCommerce / Settings / Shipping` and set up some shipping zones with flat rate shipping methods
+![](https://cldup.com/LNmXhRiuV6.png)
+* Using your browser's incognito mode add any non-virtual product to your cart and view the cart. You will be prompted to enter your address to see shipping options as the store is not aware of your location due to the `Default customer location` being set to `No location by default` 
+
+![](https://cldup.com/SlP3VdTcpv.png)
+* Enter address details that match one of the shipping zones you have. 
+![](https://cldup.com/n0dmUSJMAU.png)
+* Shipping options will update and match what you specified for the shipping zone
+![](https://cldup.com/erH2vVFHUi.png)
+* Test further by repeating these steps but changing the `Default customer location` in `WooCommerce / Settings / General` to the other options and make sure the shipping options displayed match. 
+For example if you set `Default customer location` to `Shop base address` and you already have a shipping zone for your store address you should see in the cart the correct shipping option for that zone with the option to calculate shipping for your own address.
+![](https://cldup.com/MuedUwdeNW.png)
+
+
 # 3.9
 
 ### Product Blocks
