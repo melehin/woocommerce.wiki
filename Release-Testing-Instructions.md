@@ -311,6 +311,30 @@ For example if you set `Default customer location` to `Shop base address` and yo
 ![](https://cldup.com/MuedUwdeNW.png)
 
 
+**3) Enhancements and extra information on order details**
+
+To test:
+
+* Create a new order that has a mixture of items, discounts, shipping, taxes etc.
+* Open that order in `WooCommerce / Orders`
+  * Verify that the cost of the line items now displays their gross amount (before any discounts are applied) This makes it easier to understand how a discount is being applied on a line by line basis.
+  * Verify the new information on the screen is present
+    * `Items Subtotal:` and `Order Total`
+    * Displays `Paid by Customer` with the amount paid on a new line below the order total
+  * Verify the totals are correct
+
+![](https://cldup.com/vpYF_BWrGV.png)
+
+  * Refund part or all of the order
+  * Verify the new information on the screen is present
+    * It displays the total amount refunded below "Paid by customer" along with a new net payment amount
+
+![](https://cldup.com/8QVybJha2J.png)
+
+* Repeat this testing for different payment methods and combinations of items, discounts, shipping, taxes and if you are using plugins that can add fees.
+
+![](https://cldup.com/MniPwRmFwq.png)
+
 # 3.9
 
 ### Product Blocks
