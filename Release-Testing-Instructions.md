@@ -279,7 +279,8 @@ Verify that the country / region label is shown in the following instances:
 * Checkout
 * Admin order view
 * Setup Wizard
-![](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions)
+
+![](https://cldup.com/TomqCb8Bg4.png)
 
 **2) Changed the shipping options to not calculate until shipping address details are provided**
 To test:
