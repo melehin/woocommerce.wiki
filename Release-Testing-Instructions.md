@@ -349,6 +349,21 @@ To test:
 - Click on the `Continue` button;
 - You should be able to continue with Setup Wizard. 
 
+
+**5) Increased range and precision for `min_price` and `max_price` in the product meta lookup table**
+
+
+Previously the `Filter Products by Price` widget was not displaying the correct maximum price on the filter when the highest product price in the store was greater than 100,000,000.
+
+To test: 
+
+* Add or edit a product and set it's price to an amount greater than 100,000,000
+* Add `Filter Products by Price` widget in shop sidebar and see the widget price range.
+* Price range should have the correct maximum and minimum values.
+
+![](https://cldup.com/6R7rVGCfhP.png) 
+
+
 # 3.9
 
 ### Product Blocks
