@@ -262,7 +262,7 @@ To test:
 - Update the `woocommerce_setup_ab_wc_admin_onboarding` option in your database to `b` to enable new onboarding experience. The easiest way to do that is by using the snippet that you can find [here](https://gist.github.com/justinshreve/6e945dcb4714134156aba1b3c7f086cf). You can implement the snippet using the [Code Snippets](https://en-gb.wordpress.org/plugins/code-snippets/) plugin;
 - Go back to `/wp-admin/admin.php?page=wc-setup` - you should now see the new onboarding prompt screen that looks like this:
 
-![](https://cldup.com/5xcXhWbGs5.png)
+![](https://cldup.com/5W8rmAxdx0.png)
 
 - Test the continue/skip link and make sure you can use the normal setup wizard;
 - Go back to `/wp-admin/admin.php?page=wc-setup` once again, and click `Yes Please`;
