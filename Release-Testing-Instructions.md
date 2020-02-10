@@ -364,6 +364,48 @@ To test:
 ![](https://cldup.com/6R7rVGCfhP.png) 
 
 
+**6) Fix for duplicate webhook deliveries**
+
+Previously there was a possibility that WooCommerce may sometimes trigger multiple webhook deliveries for a single webhook if the webhook topic has multiple hooks. The fix means only one delivery will now happen.
+
+To test:
+
+* Navigate to `Appearance / Theme Editor` and select the `Theme Functions (functions.php)` file for editing.
+  * Add this line of code to instruct your WooCommerce installation to delivery webhooks synchronously:
+
+`add_filter( 'woocommerce_webhook_deliver_async', '__return_false' );`
+  * Save your changes by clicking `Update File`
+
+![](https://cldup.com/pSakbQRWDh.png)
+
+* Set up a [Webhook](https://docs.woocommerce.com/document/webhooks/) delivery URL via [https://webhook.site](https://webhook.site). The URL will be created automatically as soon as you visit the site. Copy the URL to clipboard:
+
+![](https://cldup.com/AWF8dDEKWw.png)
+
+* Navigate to `WooCommerce > Settings > Advanced > Webhooks`:
+
+![](https://cldup.com/Wp_cQgoior.png)
+
+* Create a new Webhook, choosing a webhook topic that has multiple hooks defined. For example, Customer Created (which has 3 defined).
+- Name: `Testing webhook delivery fix`
+- Status: `Active`
+- Topic: `Customer created`
+- Delivery URL: paste the URL you copied in the previous step on `https://webhook.site`
+- Secret: `test`
+- API Version: `WP REST API Integration v3`
+- Save
+
+![](https://cldup.com/GxbdC_wf9x.png)
+
+* Navigate to `Users / Add New` and manually create a customer in your WooCommerce Store (use `Role` of `Customer`)
+
+![](https://cldup.com/cWJ4mK3JAw.png)
+
+* The hook should be fired off which can be checked on the [https://webhook.site](https://webhook.site)
+* Check error logs by navigating to `WooCommerce / Status / Logs` and selecting `webhooks delivery` log in the dropdown field. Verify that the customer was delivered once (not 3 times):
+
+![](https://cldup.com/Ns7fPuhiCn.png)
+
 # 3.9
 
 ### Product Blocks
