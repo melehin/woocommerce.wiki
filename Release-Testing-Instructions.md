@@ -225,19 +225,7 @@ To test:
 
 ![](https://cldup.com/MniPwRmFwq.png)
 
-**3) Increased range and precision for `min_price` and `max_price` in the product meta lookup table**
-
-Previously the `Filter Products by Price` widget was not displaying the correct maximum price on the filter when the highest product price in the store was greater than 100,000,000.
-
-To test: 
-
-* Add or edit a product and set it's price to an amount greater than 100,000,000
-* Add `Filter Products by Price` widget in shop sidebar and see the widget price range.
-* Price range should have the correct maximum and minimum values.
-
-![](https://cldup.com/6R7rVGCfhP.png) 
-
-**4) Fix for duplicate webhook deliveries**
+**3) Fix for duplicate webhook deliveries**
 
 Previously there was a possibility that WooCommerce may sometimes trigger multiple webhook deliveries for a single webhook if the webhook topic has multiple hooks. The fix means only one delivery will now happen.
 
