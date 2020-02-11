@@ -172,16 +172,7 @@ To test:
 
 In addition to the above, we have also included the following user-facing enhancements and bug fixes in WooCommerce 4.0:
 
-**1) Updated “Country” Label to “Country / Region”.**
-To test:
-Verify that the country / region label is shown in the following instances:
-* Checkout
-* Admin order view
-* Setup Wizard
-
-![](https://cldup.com/TomqCb8Bg4.png)
-
-**2) Changed the shipping options to not calculate until shipping address details are provided**
+**1) Changed the shipping options to not calculate until shipping address details are provided**
 To test:
 
 * Navigate to `WooCommerce / Settings / General` and make sure `Store Address` is filled out with a test location of your choice and `Default customer location` is set to `No location by default`.
@@ -210,7 +201,7 @@ For example if you set `Default customer location` to `Shop base address` and yo
 ![](https://cldup.com/MuedUwdeNW.png)
 
 
-**3) Enhancements and extra information on order details**
+**2) Enhancements and extra information on order details**
 
 To test:
 
@@ -234,23 +225,7 @@ To test:
 
 ![](https://cldup.com/MniPwRmFwq.png)
 
-**4) Old Setup Wizard shipping setup verification logic correction:**
-
-To test:
-
-- Set up a new site or remove your shipping set up on an existing site by removing shipping methods and zones via `WooCommerce / Settings / Shipping / Shipping zones`;
-- Start the Setup Wizard. If you are testing on the new site and presented with the window that reads `Get your store up and running more quickly with our new and improved setup experience`, select `Continue with the old setup wizard`. If you are testing on the existing site, you can append `admin.php?page=wc-setup` to your site's URL to start the Setup Wizard. Your final URL should look as follows: `https://my-test-site.com/wp-admin/admin.php?page=wc-setup` - proceed with the old Setup Wizard by selecting `Continue with the old setup wizard` option. 
-- On the `Shipping` setup step, select `Free Shipping` for the local shipping zone;
-- Next, disable the toggle next to `Locations not covered by your other zones`. Your setup should look as follows:
-
-![](https://cldup.com/L_7heJibg3.jpg)
-
-- Click on the `Continue` button;
-- You should be able to continue with Setup Wizard. 
-
-
-**5) Increased range and precision for `min_price` and `max_price` in the product meta lookup table**
-
+**3) Increased range and precision for `min_price` and `max_price` in the product meta lookup table**
 
 Previously the `Filter Products by Price` widget was not displaying the correct maximum price on the filter when the highest product price in the store was greater than 100,000,000.
 
@@ -262,8 +237,7 @@ To test:
 
 ![](https://cldup.com/6R7rVGCfhP.png) 
 
-
-**6) Fix for duplicate webhook deliveries**
+**4) Fix for duplicate webhook deliveries**
 
 Previously there was a possibility that WooCommerce may sometimes trigger multiple webhook deliveries for a single webhook if the webhook topic has multiple hooks. The fix means only one delivery will now happen.
 
