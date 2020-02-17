@@ -13,11 +13,69 @@ This document contains all the testing instructions for new features and enhance
 # 4.0
 
 WooCommerce 4.0 includes 3 main features
-- WooCommerce Admin
 - Action Scheduler 3.0
+- WooCommerce Admin
 - New Onboarding Experience
 
 It also contains several bug fixes and enhancements that we would like to be tested as well.
+
+### Action Scheduler 3.0
+
+In this release, there is an upgrade of the Action Scheduler library to [Action Scheduler 3.0](https://woocommerce.wordpress.com/2020/01/08/action-scheduler-3-0/). This upgrade is a new, more performant version of Action Scheduler which utilizes custom tables to provide a good experience even on stores with large volumes of orders and posts in the database. This should considerably reduce the load on the standard WordPress database tables while enabling advanced analytics to run even on large stores.
+
+The main thing we want to test is that everything keeps working as usual after the upgrade. 
+
+There are 2 ways to test Action Scheduler. Feel free to pick the one you feel more comfortable with:
+
+* Basic
+* Advanced
+
+_Basic:_
+
+1) **Make sure you run WooCommerce 3.9.2 on your site and don't have WooCommerce Admin plugin installed;**
+2) Set up a [Webhook](https://docs.woocommerce.com/document/webhooks/) delivery URL via [https://webhook.site](https://webhook.site). The URL will be created automatically as soon as you visit the site. Copy the URL to clipboard:
+
+![](https://cldup.com/5XRhermX7w.jpg)
+
+3) Create a Webhook in WooCommerce by navigating to `WooCommerce > Settings > Advanced > Webhooks`:
+
+- Name: `Action Scheduler Test Webhook`
+- Status: `Active`
+- Topic: `Order updated`
+- Delivery URL: paste the URL you copied in the previous step on `https://webhook.site`
+- Secret: `test`
+- API Version: `WP REST API Integration v3`
+- Save
+
+Your Webhook data should look as follows:
+
+![](https://cldup.com/-hACKvwfrG.jpg)
+
+4) Next, navigate to any order on your site and change order status. For example, from `processing` to `completed`;
+5) The hook should be fired off which can be checked on the `https://webhook.site`:
+
+![](https://cldup.com/Fhieu1lP_o.jpg)
+
+6) Check error logs by navigating to `WooCommerce / Status / Logs` and selecting `webhooks delivery` log in the dropdown field. Verify that your hook firing was logged and that there are no errors:
+
+![](https://cldup.com/0y_dujaamO.jpg)
+
+7) **Update WooCommerce to beta version 4.0** and repeat the steps 4-6 (you can use the same webhook);
+
+8) Make sure the hook fires and that there are no errors in the logs. 
+
+_Advanced:_
+
+* For more thorough testing, generate a lot of orders. You can use [WC Smooth Generator](https://github.com/woocommerce/wc-smooth-generator) to create fake customers, products, and orders.
+
+* Repeat steps 1-3 from _Basic_ testing instructions;
+* Install [WooCommerce Admin](https://wordpress.org/plugins/woocommerce-admin/) plugin and start processing data by navigating to `Analytics > Settings`:
+
+![](https://cldup.com/KuAs_fYAm2.jpg)
+
+* While the data is being processed, update WooCommerce to beta version 4.0;
+* Check the logs after the data is done processing. There should be no errors in the logs. 
+
 
 ### WooCommerce Admin
 
@@ -86,63 +144,6 @@ Your site may not have any notices (not all the sites do at any given moment) bu
 
 ![](https://cldup.com/stxFu6UBt7.jpg)
  
-
-### Action Scheduler 3.0
-
-In this release, there is an upgrade of the Action Scheduler library to [Action Scheduler 3.0](https://woocommerce.wordpress.com/2020/01/08/action-scheduler-3-0/). This upgrade is a new, more performant version of Action Scheduler which utilizes custom tables to provide a good experience even on stores with large volumes of orders and posts in the database. This should considerably reduce the load on the standard WordPress database tables while enabling advanced analytics to run even on large stores.
-
-The main thing we want to test is that everything keeps working as usual after the upgrade. 
-
-There are 2 ways to test Action Scheduler. Feel free to pick the one you feel more comfortable with:
-
-* Basic
-* Advanced
-
-_Basic:_
-
-1) Make sure you run WooCommerce 3.9.1 on your site and don't have WooCommerce Admin plugin installed;
-2) Set up a [Webhook](https://docs.woocommerce.com/document/webhooks/) delivery URL via [https://webhook.site](https://webhook.site). The URL will be created automatically as soon as you visit the site. Copy the URL to clipboard:
-
-![](https://cldup.com/5XRhermX7w.jpg)
-
-3) Create a Webhook in WooCommerce by navigating to `WooCommerce > Settings > Advanced > Webhooks`:
-
-- Name: `Action Scheduler Test Webhook`
-- Status: `Active`
-- Topic: `Order updated`
-- Delivery URL: paste the URL you copied in the previous step on `https://webhook.site`
-- Secret: `test`
-- API Version: `WP REST API Integration v3`
-- Save
-
-Your Webhook data should look as follows:
-
-![](https://cldup.com/-hACKvwfrG.jpg)
-
-4) Next, navigate to any order on your site and change order status. For example, from `processing` to `completed`;
-5) The hook should be fired off which can be checked on the `https://webhook.site`:
-
-![](https://cldup.com/Fhieu1lP_o.jpg)
-
-6) Check error logs by navigating to `WooCommerce / Status / Logs` and selecting `webhooks delivery` log in the dropdown field. Verify that your hook firing was logged and that there are no errors:
-
-![](https://cldup.com/0y_dujaamO.jpg)
-
-7) Update WooCommerce to beta version 4.0 and repeat the steps 4-6 (you can use the same webhook);
-
-8) Make sure the hook fires and that there are no errors in the logs. 
-
-_Advanced:_
-
-* For more thorough testing, generate a lot of orders. You can use [WC Smooth Generator](https://github.com/woocommerce/wc-smooth-generator) to create fake customers, products, and orders.
-
-* Repeat steps 1-3 from _Basic_ testing instructions;
-* Install [WooCommerce Admin](https://wordpress.org/plugins/woocommerce-admin/) plugin and start processing data by navigating to `Analytics > Settings`:
-
-![](https://cldup.com/KuAs_fYAm2.jpg)
-
-* While the data is being processed, update WooCommerce to beta version 4.0;
-* Check the logs after the data is done processing. There should be no errors in the logs. 
 
 ### New Onboarding Experience
 
