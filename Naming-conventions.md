@@ -29,7 +29,19 @@ Hook name examples (actions or filters):
 
 # JS
 
-Use [WordPress JS naming conventions](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/javascript/#naming-conventions).
+WooCommerce core follows [WordPress JS naming conventions](https://developer.wordpress.org/coding-standards/wordpress-coding-standards/javascript/#naming-conventions). As with PHP, function, class, and hook names should be prefixed, but the convention for JS is slightly different, and camelCase is used instead of snake_case. For functions, the prefix is `wc`, for classes is `WC` and for hooks is `woocommerce`.
+
+Function name example:
+
+- `wcSettings()`
+
+Class name example:
+
+- `WCOrdersTable`
+
+Hook name example (actions or filters):
+
+- `woocommerceTracksEventProperties`
 
 # CSS and SASS
 
