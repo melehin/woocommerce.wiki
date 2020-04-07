@@ -114,7 +114,7 @@ Note that once you complete each task, it should be marked as completed on the T
 
 Proceed with filling out the details of the store location. 
 
-**Note that it is possible that you encounter a blank screen when clicking on the shipping task. Try waiting for a few minutes and refresh the page - the section seems to eventually come up. We are aware of this issue in beta and tracking it [here](https://github.com/woocommerce/woocommerce-admin/issues/4047). **
+**Note that it is possible that you encounter a blank screen when clicking on the shipping task. Try waiting for a few minutes and refresh the page - the section seems to eventually come up. We are aware of this issue in beta and tracking it [here](https://github.com/woocommerce/woocommerce-admin/issues/4047).**
 
 - `Set up tax` task - please test it. You should see the following upon clicking on it:
 
