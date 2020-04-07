@@ -100,6 +100,14 @@ Next, test the task list steps by going through each of them one at a time:
 1. See the documentation on [Adding and Managing Products](https://docs.woocommerce.com/document/managing-products/) in order to know what to expect during the steps of creating a product. As a minimum, please test creating `simple` and `variable` products. 
 2. See the documentation on [Product CSV Importer and Exporter](https://docs.woocommerce.com/document/product-csv-importer-exporter/) in order to know what to expect when importing products. You can use this [sample CSV file](https://docs.woocommerce.com/document/product-csv-importer-exporter/dummy-data/) for products import testing. 
 
+- `Personalize your store` task - is pretty straightforward. You should see the following upon clicking on it:
+
+![](https://cldup.com/CIO0seg8pt.png)
+
+Note that once you complete each task, it should be marked as completed on the Task List:
+
+![](https://cldup.com/1HnGRabAp8.jpg)
+
 # 4.0
 
 WooCommerce 4.0 includes 3 main features:
