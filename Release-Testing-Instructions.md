@@ -85,6 +85,12 @@ In order to try different options, you can select one of the options and make su
 
 ![](https://cldup.com/Sp1Jk8ndFi.jpg)
 
+Next, test the task list steps by going through each of them one at a time:
+
+- Purchase and Install extensions - feel free to skip it but make sure the pop-up window appears in order to buy them:
+
+![](https://cldup.com/v9lexKy1Zt.jpg)
+
 # 4.0
 
 WooCommerce 4.0 includes 3 main features:
