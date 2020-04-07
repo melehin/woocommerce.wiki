@@ -43,6 +43,11 @@ To test:
 
 - Go through the new Setup Wizard and make sure you can complete all the steps successfully. 
 
+Setup Wizard steps include the following:
+
+- After filling out store address details and clicking on the `Continue` button, you should be presented with usage tracking window:
+
+![](https://cldup.com/ZJ7wH3WHmL.jpg)
 
 # 4.0
 
