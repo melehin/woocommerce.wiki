@@ -53,6 +53,10 @@ Setup Wizard steps include the following:
 
 ![](https://cldup.com/lAA7fMYBVN.jpg)
 
+- Next, you should see the product types section:  
+
+![](https://cldup.com/DgtdTO2rG5.jpg)
+
 # 4.0
 
 WooCommerce 4.0 includes 3 main features:
