@@ -61,6 +61,18 @@ Setup Wizard steps include the following:
 
 ![](https://cldup.com/5_oS9yhJoZ.jpg)
 
+- Next, you should be presented with the themes section:
+
+![](https://cldup.com/gxFfOgNOJn.jpg)
+
+Test the following options here:
+
+- Continue with my active theme
+- Choose `Storefront` theme (Free)
+- Scroll to the bottom of the page and select the option to upload a theme. Download any free theme from the [WordPress.org Themes repository (themes already filtered to support WooCommerce)](https://wordpress.org/themes/search/woocommerce/) and try to upload the zip file of that theme in the themes section of the onboarding wizard:
+
+
+
 # 4.0
 
 WooCommerce 4.0 includes 3 main features:
