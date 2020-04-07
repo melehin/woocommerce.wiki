@@ -79,7 +79,11 @@ In order to try different options, you can select one of the options and make su
 
 ![](https://cldup.com/CoakQHyJiz.jpg)
 
-- Click on `Yes please!` button to proceed with installation of WooCommerce Services;
+- Click on `Yes please!` button to proceed with the installation of WooCommerce Services;
+
+- You should then be done with the onboarding and be directed back to the WordPress Dashboard and a task list:
+
+![](https://cldup.com/Sp1Jk8ndFi.jpg)
 
 # 4.0
 
