@@ -2,6 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 ## Table of Contents
 
+- [4.1](#41)
 - [4.0](#40)
 - [3.9](#39)
 - [3.8](#38)
@@ -10,9 +11,42 @@
 
 This document contains all the testing instructions for new features and enhancement that are added to each new release. Bugfix testing instructions will remain part of each PR only.
 
+# 4.1
+
+WooCommerce 4.1 includes the following features:
+
+- New Onboarding Experience
+
+It also contains several bug fixes and enhancements that we would like to be tested as well.
+
+### New Onboarding Experience
+
+This release adds an a/b test to the setup wizard, which for 50% of users will allow opt-in to the new WooCommerce Admin onboarding experience. This allows us to test our changes, prior to launching for all new users next year.
+
+**Note that the new onboarding experience is available on sites running WordPress 5.3+.**
+
+For users in the test group, the WooCommerce Admin installation step is done before anything else, and the user is redirected to the new onboarding experience after install.
+
+To test:
+
+- Go to `/wp-admin/admin.php?page=wc-setup` and try your luck with the a/b test logic. If you are part of the 50% that gets selected for the `a` (control) old version, you should just see the normal setup wizard with no changes as shown below:
+
+![](https://cldup.com/jhDZMAPt6C.png)
+
+- Update the `woocommerce_setup_ab_wc_admin_onboarding` option in your database to `b` to enable new onboarding experience. The easiest way to do that is by using the snippet that you can find [here](https://gist.github.com/justinshreve/6e945dcb4714134156aba1b3c7f086cf). You can implement the snippet using the [Code Snippets](https://en-gb.wordpress.org/plugins/code-snippets/) plugin;
+- Go back to `/wp-admin/admin.php?page=wc-setup` - you should now see the new onboarding prompt screen that looks like this:
+
+![](https://cldup.com/5W8rmAxdx0.png)
+
+- Test the continue/skip link and make sure you can use the normal setup wizard;
+- Go back to `/wp-admin/admin.php?page=wc-setup` once again, and click `Yes Please`;
+- You should be redirected to the start of the new onboarding experience;
+- Go through the new Setup Wizard and make sure you can complete all the steps successfully. 
+
+
 # 4.0
 
-WooCommerce 4.0 includes 3 main features
+WooCommerce 4.0 includes 3 main features:
 - Action Scheduler 3.0
 - WooCommerce Admin
 - New Onboarding Experience
