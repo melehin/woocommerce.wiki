@@ -192,9 +192,6 @@ Screenshot showing how to add code snippet via Code Snippets plugin is below:
 
 ![](https://cldup.com/myVE2XaDFq.jpg)
 
-#### Use Case 2:
-
-#### Use Case 3:
 
 # 4.0
 
