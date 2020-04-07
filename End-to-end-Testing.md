@@ -86,7 +86,7 @@ Setup Wizard e2e test (located in `activate-and-setup` directory) will run befor
 
 - Run `npm install`
 
-- Run `composer install --no-dev`
+- Run `composer install`
 
 - Run `npm run build`
 
