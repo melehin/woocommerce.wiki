@@ -75,6 +75,10 @@ Test the following options here:
 
 In order to try different options, you can select one of the options and make sure you can proceed to the next step. Once you can see the next section, go back (via the browser `Click to go back` option) to the themes section and select another theme option. 
 
+- Next, you should be able to see WooCommerce Services section:
+
+![](https://cldup.com/CoakQHyJiz.jpg)
+
 # 4.0
 
 WooCommerce 4.0 includes 3 main features:
