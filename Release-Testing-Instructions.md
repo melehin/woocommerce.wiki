@@ -116,6 +116,8 @@ Proceed with filling out the details of the store location.
 
 **Note that it is possible that you encounter a blank screen when clicking on the shipping task. Try waiting for a few minutes and refresh the page - the section seems to eventually come up. We are aware of this issue in beta and tracking it [here](https://github.com/woocommerce/woocommerce-admin/issues/4047).**
 
+If the shipping section doesn't come up, please test setting up shipping as described in [Setting up Shipping Zones](https://docs.woocommerce.com/document/setting-up-shipping-zones/) documentation. In order to get to the settings part of WooCommerce, add the following to your site's URL: `wp-admin/admin.php?page=wc-settings`. The final URL should look as follows: `yoursite.com/wp-admin/admin.php?page=wc-settings`
+
 - `Set up tax` task - please test it. You should see the following upon clicking on it:
 
 ![](https://cldup.com/vQQ-PVJ7YD.png)
