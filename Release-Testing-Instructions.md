@@ -108,6 +108,22 @@ Note that once you complete each task, it should be marked as completed on the T
 
 ![](https://cldup.com/1HnGRabAp8.jpg)
 
+- `Set up shipping` task - please skip as we encountered issues with it during pre-beta testing. Instead, please test setting up shipping as described in the [Setting up Shipping Zones](https://docs.woocommerce.com/document/setting-up-shipping-zones/) documentation. 
+
+- `Set up tax` task - please test it. You should see the following upon clicking on it:
+
+![](https://cldup.com/vQQ-PVJ7YD.png)
+
+Test both enabling automated sales tax calculations and manually setting up taxes:
+
+1. Automated tax calculations - click on the `Connect` button to proceed. You will need WordPress.com account in order to proceed here:
+
+![](https://cldup.com/tXshHaeN4Q.jpg)
+
+You can use your existing WordPress.com account or create a new one by selecting an option to create a new account.
+
+2. Manually set up tax - click on `Set up tax rates manually`. The documentation on how to set up tax manually can be found in [Setting up Taxes in WooCommerce](https://docs.woocommerce.com/document/setting-up-taxes-in-woocommerce/). 
+
 # 4.0
 
 WooCommerce 4.0 includes 3 main features:
