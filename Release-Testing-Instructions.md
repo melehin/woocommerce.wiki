@@ -37,7 +37,10 @@ To test:
 
 - Test `Not right now` link below the `Yes please` button and confirm that you can go back to the Dashboard where you started;
 - Click on `Run the Setup Wizard` on the Dashboard once again, and then click `Yes please`;
-- You should be redirected to the start of the new onboarding experience;
+- You should be redirected to the start of the new onboarding experience:
+
+![](https://cldup.com/-EAhkDRNHk.jpg)
+
 - Go through the new Setup Wizard and make sure you can complete all the steps successfully. 
 
 
