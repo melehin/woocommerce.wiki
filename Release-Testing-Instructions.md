@@ -71,7 +71,9 @@ Test the following options here:
 - Choose `Storefront` theme (Free)
 - Scroll to the bottom of the page and select the option to upload a theme. Download any free theme from the [WordPress.org Themes repository (themes already filtered to support WooCommerce)](https://wordpress.org/themes/search/woocommerce/) and try to upload the zip file of that theme in the themes section of the onboarding wizard:
 
+![](https://cldup.com/TJKsvTXe_e.jpg)
 
+In order to try different options, you can select one of the options and make sure you can proceed to the next step. Once you can see the next section, go back (via the browser `Click to go back` option) to the themes section and select another theme option. 
 
 # 4.0
 
