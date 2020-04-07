@@ -13,7 +13,7 @@ This document contains all the testing instructions for new features and enhance
 
 # 4.1
 
-WooCommerce 4.1 includes the following features:
+WooCommerce 4.1 includes the following new feature:
 
 - New Onboarding Experience
 
