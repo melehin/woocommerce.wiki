@@ -57,6 +57,10 @@ Setup Wizard steps include the following:
 
 ![](https://cldup.com/DgtdTO2rG5.jpg)
 
+- Next, you should be able to see the business details section. Proceed with installing plugins that are offered:
+
+![](https://cldup.com/5_oS9yhJoZ.jpg)
+
 # 4.0
 
 WooCommerce 4.0 includes 3 main features:
