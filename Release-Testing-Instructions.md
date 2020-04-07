@@ -17,7 +17,7 @@ WooCommerce 4.1 includes the following new feature:
 
 - New Onboarding Experience
 
-It also contains several bug fixes and enhancements that we would like to be tested as well.
+It also contains bug fixes related to tax calculations that we would like to be tested as well.
 
 ### New Onboarding Experience
 
@@ -145,6 +145,18 @@ If you are not able to complete some of the tasks but need to move forward to ac
 Once you click on the option to skip store setup, you should be able to see all other sections which are usually available in WooCommerce as shown below:
 
 ![](https://cldup.com/GNhVm_rcsZ.jpg)
+
+### Bug fixes related to Tax Calculations: 
+
+Please test the following use cases:
+
+#### Use Case 1:
+
+
+
+#### Use Case 2:
+
+#### Use Case 3:
 
 # 4.0
 
