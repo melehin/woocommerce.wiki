@@ -49,6 +49,10 @@ Setup Wizard steps include the following:
 
 ![](https://cldup.com/ZJ7wH3WHmL.jpg)
 
+- Next, you should be presented with the store industry selection: 
+
+![](https://cldup.com/lAA7fMYBVN.jpg)
+
 # 4.0
 
 WooCommerce 4.0 includes 3 main features:
