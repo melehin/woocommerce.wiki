@@ -27,9 +27,9 @@ This release enables new onboarding experience to 100% of users.
 
 To test:
 
-- Go to `yoursite.com/wp-admin/`. Depending on whether you have a brand new installation or existing site, the ne onboarding wizard will either be initiated automatically or there will be a button to `Run the Setup Wizard` on the Dashboard:
+- Go to `yoursite.com/wp-admin/`. Depending on whether you have a brand new installation or existing site, the ne onboarding wizard will either be started automatically or there will be a button to `Run the Setup Wizard` on the Dashboard:
 
-![]()
+![](https://cldup.com/zTTxY3KyGw.jpg)
 
 - Update the `woocommerce_setup_ab_wc_admin_onboarding` option in your database to `b` to enable new onboarding experience. The easiest way to do that is by using the snippet that you can find [here](https://gist.github.com/justinshreve/6e945dcb4714134156aba1b3c7f086cf). You can implement the snippet using the [Code Snippets](https://en-gb.wordpress.org/plugins/code-snippets/) plugin;
 - Go back to `/wp-admin/admin.php?page=wc-setup` - you should now see the new onboarding prompt screen that looks like this:
