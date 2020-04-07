@@ -25,13 +25,11 @@ This release enables new onboarding experience to 100% of users.
 
 **Note that the new onboarding experience is available on sites running WordPress 5.3+.**
 
-For users in the test group, the WooCommerce Admin installation step is done before anything else, and the user is redirected to the new onboarding experience after install.
-
 To test:
 
-- Go to `/wp-admin/admin.php?page=wc-setup` and try your luck with the a/b test logic. If you are part of the 50% that gets selected for the `a` (control) old version, you should just see the normal setup wizard with no changes as shown below:
+- Go to `yoursite.com/wp-admin/`. Depending on whether you have a brand new installation or existing site, the ne onboarding wizard will either be initiated automatically or there will be a button to `Run the Setup Wizard` on the Dashboard:
 
-![](https://cldup.com/jhDZMAPt6C.png)
+![]()
 
 - Update the `woocommerce_setup_ab_wc_admin_onboarding` option in your database to `b` to enable new onboarding experience. The easiest way to do that is by using the snippet that you can find [here](https://gist.github.com/justinshreve/6e945dcb4714134156aba1b3c7f086cf). You can implement the snippet using the [Code Snippets](https://en-gb.wordpress.org/plugins/code-snippets/) plugin;
 - Go back to `/wp-admin/admin.php?page=wc-setup` - you should now see the new onboarding prompt screen that looks like this:
