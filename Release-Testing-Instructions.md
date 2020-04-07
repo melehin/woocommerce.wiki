@@ -21,7 +21,7 @@ It also contains several bug fixes and enhancements that we would like to be tes
 
 ### New Onboarding Experience
 
-This release adds an a/b test to the setup wizard, which for 50% of users will allow opt-in to the new WooCommerce Admin onboarding experience. This allows us to test our changes, prior to launching for all new users next year.
+This release enables new onboarding experience to 100% of users. 
 
 **Note that the new onboarding experience is available on sites running WordPress 5.3+.**
 
