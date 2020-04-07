@@ -148,11 +148,49 @@ Once you click on the option to skip store setup, you should be able to see all 
 
 ### Bug fixes related to Tax Calculations: 
 
+Before you start testing tax calculations, make sure tax calculations are enabled on your site:
+
+![](https://cldup.com/EViafuDOox.jpg)
+
 Please test the following use cases:
 
 #### Use Case 1:
 
+- Configure tax settings as shown below:
 
+![](https://cldup.com/Y8YFBuXlmO.jpg)
+
+- Add 10% tax rate:
+
+![](https://cldup.com/gcc0yqoPQt.jpg)
+
+- Download and install the [Code Snippets](https://wordpress.org/plugins/code-snippets/) plugin;
+
+- Add the following code snippet to the site using the plugin above (you can also add it directly to your theme's `functions.php` file):
+
+```
+add_action('woocommerce_cart_calculate_fees', 'set_box_fee', 10);
+function set_box_fee($cart) {
+    $boxFee = 1.5/1.1; // 1.5€ fee, of which we only need the net part
+    $cart->add_fee(__('Packaging', 'woocommerce'), $boxFee, true);
+}
+```
+
+Screenshot showing how to add code snippet via Code Snippets plugin is below:
+
+![](https://cldup.com/vt74x7QbsJ.jpg)
+
+- Create a simple product with a price of $71.50:
+
+![](https://cldup.com/DwxdnaaHHW.jpg)
+
+- Create a coupon with a 3% cart discount:
+
+![](https://cldup.com/pn5e8IAuu7.jpg)
+
+- On the front-end of the site, add the product you created to cart, move to checkout page (no need to actually place an order) and apply a coupon. **The product total amount should be 0.86**:
+
+![](https://cldup.com/myVE2XaDFq.jpg)
 
 #### Use Case 2:
 
