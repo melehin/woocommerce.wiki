@@ -98,7 +98,7 @@ Next, test the task list steps by going through each of them one at a time:
 - Test adding product manually and by importing products:
 
 1. See the documentation on [Adding and Managing Products](https://docs.woocommerce.com/document/managing-products/) in order to know what to expect during the steps of creating a product. As a minimum, please test creating `simple` and `variable` products. 
-2. See the documentation on [Product CSV Importer and Exporter](https://docs.woocommerce.com/document/product-csv-importer-exporter/) in order to know what to expect when importing products. 
+2. See the documentation on [Product CSV Importer and Exporter](https://docs.woocommerce.com/document/product-csv-importer-exporter/) in order to know what to expect when importing products. You can use this [sample CSV file](https://docs.woocommerce.com/document/product-csv-importer-exporter/dummy-data/) for products import testing. 
 
 # 4.0
 
