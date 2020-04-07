@@ -27,17 +27,16 @@ This release enables new onboarding experience to 100% of users.
 
 To test:
 
-- Go to `yoursite.com/wp-admin/`. Depending on whether you have a brand new installation or existing site, the ne onboarding wizard will either be started automatically or there will be a button to `Run the Setup Wizard` on the Dashboard:
+- Go to `yoursite.com/wp-admin/`. Depending on whether you have a brand new installation or existing site where you've never run onboarding wizard before, the new onboarding wizard will either be started automatically or there will be a button to `Run the Setup Wizard` on the Dashboard:
 
 ![](https://cldup.com/zTTxY3KyGw.jpg)
 
-- Update the `woocommerce_setup_ab_wc_admin_onboarding` option in your database to `b` to enable new onboarding experience. The easiest way to do that is by using the snippet that you can find [here](https://gist.github.com/justinshreve/6e945dcb4714134156aba1b3c7f086cf). You can implement the snippet using the [Code Snippets](https://en-gb.wordpress.org/plugins/code-snippets/) plugin;
-- Go back to `/wp-admin/admin.php?page=wc-setup` - you should now see the new onboarding prompt screen that looks like this:
+- Click on `Run the Setup Wizard`, you should be able to see the following section asking you if you want to proceed. Note that if setup wizard started automatically, you should see the same screen:
 
-![](https://cldup.com/5W8rmAxdx0.png)
+![](https://cldup.com/YE56NcSKCl.jpg)
 
-- Test the continue/skip link and make sure you can use the normal setup wizard;
-- Go back to `/wp-admin/admin.php?page=wc-setup` once again, and click `Yes Please`;
+- Test `Not right now` link below the `Yes please` button and confirm that you can go back to the Dashboard where you started;
+- Click on `Run the Setup Wizard` on the Dashboard once again, and then click `Yes please`;
 - You should be redirected to the start of the new onboarding experience;
 - Go through the new Setup Wizard and make sure you can complete all the steps successfully. 
 
