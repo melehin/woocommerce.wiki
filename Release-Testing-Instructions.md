@@ -108,7 +108,13 @@ Note that once you complete each task, it should be marked as completed on the T
 
 ![](https://cldup.com/1HnGRabAp8.jpg)
 
-- `Set up shipping` task - please skip as we encountered issues with it during pre-beta testing. Instead, please test setting up shipping as described in the [Setting up Shipping Zones](https://docs.woocommerce.com/document/setting-up-shipping-zones/) documentation. 
+- `Set up shipping` task - upon clicking on the task, you should see the following:
+
+![](https://cldup.com/HmbF_mPwiN.png)
+
+Proceed with filling out the details of the store location. 
+
+Note that it is possible that you encounter a blank screen when clicking on the shipping task. Try waiting for a few minutes and refresh the page - the section seems to eventually come up. We are aware of this issue in beta and tracking it [here](https://github.com/woocommerce/woocommerce-admin/issues/4047). 
 
 - `Set up tax` task - please test it. You should see the following upon clicking on it:
 
