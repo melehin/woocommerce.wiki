@@ -142,6 +142,10 @@ If you are not able to complete some of the tasks but need to move forward to ac
 
 ![](https://cldup.com/1fR3VxpOds.jpg)
 
+Once you click on the option to skip store setup, you should be able to see all other sections which are usually available in WooCommerce as shown below:
+
+![](https://cldup.com/GNhVm_rcsZ.jpg)
+
 # 4.0
 
 WooCommerce 4.0 includes 3 main features:
