@@ -87,9 +87,18 @@ In order to try different options, you can select one of the options and make su
 
 Next, test the task list steps by going through each of them one at a time:
 
-- Purchase and Install extensions - feel free to skip it but make sure the pop-up window appears in order to buy them:
+- `Purchase and Install extensions` task - feel free to skip it but make sure the pop-up window appears in order to buy them:
 
 ![](https://cldup.com/v9lexKy1Zt.jpg)
+
+- `Add your first product` task - you will be redirected to sub-task list where you can select to either create product manually, import products or migrate:
+
+![](https://cldup.com/4snjO9oNnu.jpg)
+
+- Test adding product manually and by importing products:
+
+1. See the documentation on [Adding and Managing Products](https://docs.woocommerce.com/document/managing-products/) in order to know what to expect during the steps of creating a product. As a minimum, please test creating `simple` and `variable` products. 
+2. See the documentation on [Product CSV Importer and Exporter](https://docs.woocommerce.com/document/product-csv-importer-exporter/) in order to know what to expect when importing products. 
 
 # 4.0
 
