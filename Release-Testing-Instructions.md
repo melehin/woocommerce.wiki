@@ -122,6 +122,10 @@ Test both enabling automated sales tax calculations and manually setting up taxe
 
 You can use your existing WordPress.com account or create a new one by selecting an option to create a new account.
 
+If you successfully connected WordPress.com account, you should see the following:
+
+![](https://cldup.com/22m8gzYEOX.png)
+
 2. Manually set up tax - click on `Set up tax rates manually`. The documentation on how to set up tax manually can be found in [Setting up Taxes in WooCommerce](https://docs.woocommerce.com/document/setting-up-taxes-in-woocommerce/). 
 
 # 4.0
