@@ -79,6 +79,8 @@ In order to try different options, you can select one of the options and make su
 
 ![](https://cldup.com/CoakQHyJiz.jpg)
 
+- Click on `Yes please!` button to proceed with installation of WooCommerce Services;
+
 # 4.0
 
 WooCommerce 4.0 includes 3 main features:
