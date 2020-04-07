@@ -136,6 +136,12 @@ If you successfully connected WordPress.com account, you should see the followin
 
 2. Manually set up tax - click on `Set up tax rates manually`. The documentation on how to set up tax manually can be found in [Setting up Taxes in WooCommerce](https://docs.woocommerce.com/document/setting-up-taxes-in-woocommerce/). 
 
+- `Set up payment` task - you can click on it but skip setting it up by clicking on the `Done` button. 
+
+If you are not able to complete some of the tasks but need to move forward to access WooCommerce's settings, click on `Skip store setup | I'll do this later` option:
+
+![](https://cldup.com/1fR3VxpOds.jpg)
+
 # 4.0
 
 WooCommerce 4.0 includes 3 main features:
