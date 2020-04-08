@@ -192,6 +192,7 @@ Screenshot showing how to add code snippet via Code Snippets plugin is below:
 
 ![](https://cldup.com/myVE2XaDFq.jpg)
 
+This is the end of testing instructions for WooCommerce 4.1. Thanks for testing! 
 
 # 4.0
 
