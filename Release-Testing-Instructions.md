@@ -192,6 +192,28 @@ Screenshot showing how to add code snippet via Code Snippets plugin is below:
 
 ![](https://cldup.com/myVE2XaDFq.jpg)
 
+#### Use Case 2:
+
+- Configure tax settings as shown below:
+
+![](https://cldup.com/pba5yXgesP.jpg)
+
+- Add 2 tax rates as follows (note the difference in priority):
+
+![](https://cldup.com/wwQsXAYj0z.jpg)
+
+- Create [Flat Rate](https://docs.woocommerce.com/document/flat-rate-shipping/) shipping of $10.00;
+
+- Create a [simple product](https://docs.woocommerce.com/document/managing-products/#section-5) with a price of $22.99;
+
+- Add product to cart and checkout - verify that the tax on the checkout page is $3.05:
+
+![](https://cldup.com/qsa5_CYOhr.jpg)
+
+- Place an order and navigate to order page - verify that the tax is still $3.05:
+
+![](https://cldup.com/ViCncdyNWL.jpg)
+
 This is the end of testing instructions for WooCommerce 4.1. Thanks for testing! 
 
 # 4.0
