@@ -83,7 +83,7 @@ In order to try different options, you can select one of the options and make su
 
 - You should then be done with the onboarding and be directed back to the WordPress Dashboard and a task list:
 
-![](https://cldup.com/Sp1Jk8ndFi.jpg)
+![](https://cldup.com/_LR6wLOwe1.png)
 
 Next, test the task list steps by going through each of them one at a time:
 
@@ -138,13 +138,9 @@ If you successfully connected WordPress.com account, you should see the followin
 
 - `Set up payment` task - you can click on it but skip setting it up by clicking on the `Done` button. 
 
-If you are not able to complete some of the tasks but need to move forward to access WooCommerce's settings, click on `Skip store setup | I'll do this later` option:
+If you are not able to complete some of the tasks but need to move forward to access WooCommerce's settings, click on `Skip store setup` option:
 
-![](https://cldup.com/1fR3VxpOds.jpg)
-
-Once you click on the option to skip store setup, you should be able to see all other sections which are usually available in WooCommerce as shown below:
-
-![](https://cldup.com/GNhVm_rcsZ.jpg)
+![](https://cldup.com/1JXjtHMlWd.png)
 
 ### Bug fixes related to Tax Calculations: 
 
