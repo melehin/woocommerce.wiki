@@ -177,7 +177,7 @@ The onboarding updates in 4.1 also includes a special new flow for stores that s
 
 ![](https://cldup.com/TuBZTMDRMi.thumb.jpg)
 
-# WooCommerce Payments
+### WooCommerce Payments
 
 This test flow requires that you have Jetpack installed and **connected**. So be sure to install Jetpack prior to doing this, or install it during the Site Profile onboard wizard. These steps here are done with Jetpack already installed, but not connected.
 
