@@ -142,6 +142,41 @@ If you are not able to complete some of the tasks but need to move forward to ac
 
 ![](https://cldup.com/1JXjtHMlWd.png)
 
+### CBD Vertical Onboarding Flow
+
+The onboarding updates in 4.1 also includes a special new flow for stores that sell CBD and Hemp-derived products.  This flow is specific to stores located within the United States.
+
+1. Load the Onboarding Wizard by visiting `wp-admin?page=wc-setup`
+2. You should see the following screen:
+
+![](https://cldup.com/YE56NcSKCl.jpg)
+
+3. Click "Yes Please".
+4. On the next page, be sure to enter a United States based address:
+
+![](https://cldup.com/-EAhkDRNHk.jpg)
+
+5. On the Industry page, you should see "CBD and other hemp-derived products" at the bottom of the list, select that option:
+
+![](https://cldup.com/t1XWPX5f8h.png)
+
+6. Finish the balance of the Onboard Wizard Steps ( Product Types, Business Detilas, and Theme ).
+7. When you reach the "Setup Checklist", select "Setup Payments" at the bottom of the list:
+
+![](https://cldup.com/qKBxRpkYe7.png)
+
+8. On the following screen, verify that only the option for Square payements is shown, and click "Set Up" as shown:
+
+![](https://cldup.com/Ikjvo6SYcT.png)
+
+9. On the next screen, verify the plugin installs okay. Click on the "connect" button:
+
+![](https://cldup.com/RfSM7KcgAH.thumb.jpg)
+
+10. Verify that a new window opens for the Square CBD landing page:
+
+![](https://cldup.com/TuBZTMDRMi.thumb.jpg)
+
 ### Bug fixes related to Tax Calculations: 
 
 Before you start testing tax calculations, make sure tax calculations are enabled on your site:
