@@ -177,6 +177,67 @@ The onboarding updates in 4.1 also includes a special new flow for stores that s
 
 ![](https://cldup.com/TuBZTMDRMi.thumb.jpg)
 
+# WooCommerce Payments
+
+This test flow requires that you have Jetpack installed and **connected**. So be sure to install Jetpack prior to doing this, or install it during the Site Profile onboard wizard. These steps here are done with Jetpack already installed, but not connected.
+
+1. Load the Onboarding Wizard by visiting `wp-admin?page=wc-setup`
+2. You should see the following screen:
+
+![](https://cldup.com/YE56NcSKCl.jpg)
+
+3. Click "Yes Please".
+4. On the next page, **be sure to enter a United States based address**:
+
+![](https://cldup.com/-EAhkDRNHk.jpg)
+
+5. On the Industry page, make sure you **do not select CBD**:
+
+![](https://cldup.com/TCbWuSCus3.png)
+
+6. Finish the balance of the Onboard Wizard Steps ( Product Types, Business Detilas, and Theme ).
+7. When you reach the "Setup Checklist" - you need to go connect Jetpack First. Click the Jetpack link on the wp-admin sidebar menu:
+
+![](https://cldup.com/Ds3vAf6DfD.png)
+
+8. Next, follow the Jetpack connection flow. The flow depicted here shows what it looks like when already logged in to WordPress.com. Click "Set up Jetpack"
+
+![](https://cldup.com/53Wl2vwXDE-3000x3000.png)
+
+9. Follow the connection steps, again this experiene will change if you are not logged into WordPress.com. No need to report bugs in these steps as that is out of scope:
+
+![](https://cldup.com/D3HgfZtb0H-3000x3000.png)
+
+_On this screen scroll to the bottom_
+![](https://cldup.com/ng1KcmXiXg-3000x3000.png)
+
+_Select the Free Plan Option_
+![](https://cldup.com/COjupwL9mr-3000x3000.png)
+
+10. Now Jetpack is connected, but you will be on WordPress.com, click the wp-admin link in the sidebar to return to your test site:
+
+![](https://cldup.com/JFe4LtFHvu.thumb.jpg)
+
+11. This will drop you on the Jetpack page in your wp-admin, navigate back to WooCommerce:
+
+![](https://cldup.com/V8mZpsgC62.png)
+
+12. Click on Setup Payments in the setup checklist:
+
+![](https://cldup.com/RrrKOhrP4N-3000x3000.png)
+
+13. Verify you see the option for WooCommerce Payments as pictured here, and click the pink "Set up" button on this card:
+
+![](https://cldup.com/bYwfZUPNhT-3000x3000.png)
+
+14. On the subsequent screen, the plugin will be installed and activated for WooCommerce Payments. Verify that works as expected, then click the "Verify details" button:
+
+![](https://cldup.com/RSHqg7RORU-3000x3000.png)
+
+15. You should then be redirected to the connect flow as seen below. This concludes testing this part of the setup checklist flow:
+
+![](https://cldup.com/8v8dTdr2b5-3000x3000.png)
+
 ### Bug fixes related to Tax Calculations: 
 
 Before you start testing tax calculations, make sure tax calculations are enabled on your site:
