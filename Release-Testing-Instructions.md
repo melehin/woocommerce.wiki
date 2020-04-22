@@ -265,6 +265,34 @@ What we want to test here is that the connection to the various marketing servic
 
 ![](https://cldup.com/OBQQpgWDRn.jpg)
 
+2. Facebook for WooCommerce:
+
+- Click on `Finish setup`:
+
+![](https://cldup.com/nd145khq-F.jpg)
+
+- Verify that you are redirected to the Facebook section and click on the `Get started` button there:
+
+![](https://cldup.com/y4089CiljB.jpg)
+
+- Verify that you are being presented with the Login pop-up window:
+
+![](https://cldup.com/nMtOWB547W.jpg)
+
+3. Google Ads for WooCommerce:
+
+- Click on `Finish setup`:
+
+![](https://cldup.com/ltJFd_K7aC.jpg)
+
+- Verify that you are redirected to the Google Ads section and click on the `Get started` button there:
+
+![](https://cldup.com/6AET34lug8.jpg)
+
+- Verify that you are being presented with the Login pop-up window:
+
+![](https://cldup.com/uCj9o0s2Ml.jpg)
+
 ### Bug fixes related to Tax Calculations: 
 
 Before you start testing tax calculations, make sure tax calculations are enabled on your site:
