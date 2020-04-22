@@ -13,11 +13,15 @@ This document contains all the testing instructions for new features and enhance
 
 # 4.1
 
-WooCommerce 4.1 includes the following new feature:
+WooCommerce 4.1 includes the following new features:
 
-- New Onboarding Experience
+- [New Onboarding Experience](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions#new-onboarding-experience)
+- [CBD Vertical Onboarding Flow](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions#cbd-vertical-onboarding-flow)
+- [WooCommerce Payments](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions#woocommerce-payments)
 
-It also contains bug fixes related to tax calculations that we would like to be tested as well.
+It also contains bug fixes related to tax calculations that we would like to be tested as well:
+
+- [Bug fixes related to Tax Calculations](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions#bug-fixes-related-to-tax-calculations)
 
 ### New Onboarding Experience
 
