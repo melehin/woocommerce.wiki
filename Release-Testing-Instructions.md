@@ -18,6 +18,7 @@ WooCommerce 4.1 includes the following new features:
 - [New Onboarding Experience](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions#new-onboarding-experience)
 - [CBD Vertical Onboarding Flow](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions#cbd-vertical-onboarding-flow)
 - [WooCommerce Payments](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions#woocommerce-payments)
+- New Marketing Hub
 
 It also contains bug fixes related to tax calculations that we would like to be tested as well:
 
@@ -183,7 +184,7 @@ The onboarding updates in 4.1 also includes a special new flow for stores that s
 
 ### WooCommerce Payments
 
-This test flow requires that you have Jetpack installed and **connected**. So be sure to install Jetpack prior to doing this, or install it during the Site Profile onboard wizard. These steps here are done with Jetpack already installed, but not connected.
+This new feature is currently available to the stores based in the United States only. This test flow requires that you have Jetpack installed and **connected**. So be sure to install Jetpack prior to doing this, or install it during the Site Profile onboard wizard. These steps here are done with Jetpack already installed, but not connected.
 
 1. Load the Onboarding Wizard by visiting `wp-admin?page=wc-setup`
 2. You should see the following screen:
@@ -241,6 +242,28 @@ _Select the Free Plan Option_
 15. You should then be redirected to the connect flow as seen below. This concludes testing this part of the setup checklist flow:
 
 ![](https://cldup.com/8v8dTdr2b5-3000x3000.png)
+
+### New Marketing Hub:
+
+You'll notice the addition of the brand new Marketing section on the sidebar. When you click on it, you should see the following:
+
+![](https://cldup.com/rWalDrhmSz.png)
+
+What we want to test here is that the connection to the various marketing services that we offer in this section works. 
+
+1. Mailchimp for WooCommerce:
+
+- Click on `Finish setup`:
+
+![](https://cldup.com/aG2HX_sz-T.jpg)
+
+- Verify that you are redirected to the Mailchimp section and click on the `Connect` button there:
+
+![](https://cldup.com/Y15zIaicKh.jpg)
+
+- Verify that you are being presented with the Login pop-up window:
+
+![](https://cldup.com/OBQQpgWDRn.jpg)
 
 ### Bug fixes related to Tax Calculations: 
 
