@@ -293,6 +293,20 @@ What we want to test here is that the connection to the various marketing servic
 
 ![](https://cldup.com/uCj9o0s2Ml.jpg)
 
+As for the rest of the options available throughout Marketing Hub, click on each of them, and verify that the option to connect/purchase appears. For example, click on AutomateWoo:
+
+![](https://cldup.com/cv9S2MAaTP.jpg)
+
+Verify that you can see purchase section:
+
+![](https://cldup.com/Z3WMG1X8fm.jpg)
+
+Click through every link on the purchase section screen to confirm that it works. 
+
+Repeat the same steps for "HubSpot for WooCommerce" and "Amazon & eBay Integration for WooCommerce". Also, click through every link in the "WooCommerce knowledge base" section to confirm all links work:
+
+![](https://cldup.com/J_G1Eu13_2.jpg)
+
 ### Bug fixes related to Tax Calculations: 
 
 Before you start testing tax calculations, make sure tax calculations are enabled on your site:
