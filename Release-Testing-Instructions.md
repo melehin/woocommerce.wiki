@@ -32,6 +32,7 @@ This release enables new onboarding experience to 100% of users.
 
 To test:
 
+- Install WC 4.1 pre-release version
 - Go to `yoursite.com/wp-admin/`. Depending on whether you have a brand new installation or existing site where you've never run onboarding wizard before, the new onboarding wizard will either be started automatically or there will be a button to `Run the Setup Wizard` on the Dashboard:
 
 ![](https://cldup.com/zTTxY3KyGw.jpg)
