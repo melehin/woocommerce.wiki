@@ -12,7 +12,7 @@
 **Release Notes**
 - [Release Testing Instructions](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions)
   - [4.2]()
-  - [4.1]()
+  - [4.1](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.1)
   - [4.0](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.0)
   - [3.9](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-3.9)
   - [3.8](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-3.8)
