@@ -1,5 +1,3 @@
-# WooCommerce 3.8
-
 ### Product Blocks
 
 WooCommerce Product Blocks 2.4 is included in this release. WooCommerce Products Blocks is our eCommerce focused blocks for the Gutenberg editor that has been part of WordPress since 5.0.
