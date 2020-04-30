@@ -15,7 +15,7 @@
   - [4.1]()
   - [4.0]()
   - [3.9]()
-  - [3.8]()
+  - [3.8](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions---WooCommerce-3.8)
 - [3.6.x notes/FAQ](https://github.com/woocommerce/woocommerce/wiki/3.6.x-notes-FAQ)
 - [2.6.x to 3.0.0 Developer Migration Notes](2.6.x-to-3.0.0-Developer-Migration-Notes)
 - [Select2 fields not working in 3.0.x](https://github.com/woocommerce/woocommerce/wiki/Select2-fields-not-working-in-3.0.x)
