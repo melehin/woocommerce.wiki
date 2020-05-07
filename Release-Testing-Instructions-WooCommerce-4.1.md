@@ -1,13 +1,13 @@
 WooCommerce 4.1 includes the following new features:
 
-- [New Onboarding Experience](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions#new-onboarding-experience)
-- [CBD Vertical Onboarding Flow](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions#cbd-vertical-onboarding-flow)
-- [WooCommerce Payments](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions#woocommerce-payments)
-- [New Marketing Hub](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions#new-marketing-hub)
+- [New Onboarding Experience](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.1#new-onboarding-experience)
+- [CBD Vertical Onboarding Flow](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.1#cbd-vertical-onboarding-flow)
+- [WooCommerce Payments](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.1#woocommerce-payments)
+- [New Marketing Hub](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.1#new-marketing-hub)
 
 It also contains bug fixes related to tax calculations that we would like to be tested as well:
 
-- [Bug fixes related to Tax Calculations](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions#bug-fixes-related-to-tax-calculations)
+- [Bug fixes related to Tax Calculations](https://github.com/woocommerce/woocommerce/wiki/Release-Testing-Instructions-WooCommerce-4.1#bug-fixes-related-to-tax-calculations)
 
 ### New Onboarding Experience
 
