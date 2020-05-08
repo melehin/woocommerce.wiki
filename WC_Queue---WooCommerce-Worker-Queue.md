@@ -28,8 +28,8 @@ function my_job_function( $param1, $param2 ) {
     error_log( 'Param1: ' . $param1 );
     error_log( 'Param2: ' . $param2 );
 }
-add_action( 'my_job_action', 'my_job_queue', 10, 2 );
-WC()->queue()-add( 'my_job_action', array( 'param1' => 'Param 1 value', 'param2' => 'Param 2 value' ), 'my-job-group' );
+add_action( 'my_job_action', 'my_job_function', 10, 2 );
+WC()->queue()->add( 'my_job_action', array( 'param1' => 'Param 1 value', 'param2' => 'Param 2 value' ), 'my-job-group' );
 ```
 
 `WC()->queue()->schedule_single( $timestamp, $hook, $args = array(), $group = '' )` - You will use this method to execute a **one time job** that will fire at the specified timestamp as passed into `$timestamp`. You pass the hook that needs to be executed as `$hook`, any arguments you want to use inside that hook in `$args` and if you specify a group name in `$group` it will run the job as part of a group.
