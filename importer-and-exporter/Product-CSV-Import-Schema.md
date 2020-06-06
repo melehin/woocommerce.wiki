@@ -33,7 +33,7 @@ Visit the [Product CSV Importer and Exporter](https://docs.woocommerce.com/docum
 | `Type` | type | `simple`, `variation, virtual` | Product Type. Valid values: simple, variable, grouped, external, variation, virtual, downloadable. Multiple types can be used CSV separated. |
 | `SKU` | sku | `my-sku` | Required. Auto-generated if missing. |
 | `Name` | name | `My Product Name` | Required. |
-| `Published` | status | `1` | 1 for published, 0 for private, -1 for draft. |
+| `Published` | published | `1` | 1 for published, 0 for private, -1 for draft. |
 | `Is featured?` | featured | `1` | 1 or 0 |
 | `Visibility in catalog` | catalog_visibility | `visible` | Supported values: `visible`, `catalog`, `search`, `hidden` |
 | `Short Description` | short_description | `This is a product.` |  |
@@ -51,18 +51,19 @@ Visit the [Product CSV Importer and Exporter](https://docs.woocommerce.com/docum
 | `Height (unit)` | height | `20` | Parse only numbers. |
 | `Allow customer reviews?` | reviews_allowed | `1` | 1 or 0 |
 | `Purchase Note` | purchase_note | `Thanks for buying it buddy.` |  |
-| `Price` | price | `20.99` | May set sale or regular price depending on other columns. |
 | `Regular Price` | regular_price | `24.99` | Non-sale price. |
+| `Sale Price` | sale_price | `20.99` | May set sale price. |
 | `Stock` | manage_stock / stock_quantity | `20` | Numeric stock level enables stock management. `parent` can be used for variations. Blank = no stock management. |
 | `Categories` | category_ids | `Category 1, Category 1 > Category 2` | CSV list of categories. `>` used for hierarchy. |
-| `Tags` | tag_ids | `Tax 1, Tag 2` | CSV list of tags. |
+| `Tags (comma separated)` | tag_ids | `Tax 1, Tag 2` | CSV list of tags (comma separated). |
+| `Tags (space separated)` | tag_ids_spaces | `Tax 1, Tag 2` | CSV list of tags (space separated). |
 | `Shipping Class` | shipping_class_id | `Name` | Name of shipping class |
-| `Attribute 1 Name` | attributes | `Color` | Looks for global attribute or uses text if not found. Include as many as needed. "Used for variations" is set automatically. |
-| `Attribute 1 Value(s)` | attributes | `Blue, Red, Green` | List of values. Variations only need 1 value. First is used if multiple get provided. |
-| `Attribute 1 Default` | default_attributes | `Blue` | Default value for variable products. |
-| `Attribute 1 Visible` | attributes | `1` | 1 or 0. Mapping screen labels this as "Attribute Visibility" |
-| `Attribute 1 Global` | attributes | `1` | 1 or 0. Mapping screen labels this as "Is a global attribute?" |
-| `Images` | image_id / gallery_image_ids | `http://somewhere.com/image.jpg, http://somewhere.com/image2.jpg` | First is featured image. |
+| `Attribute 1 Name` | attributes:name | `Color` | Looks for global attribute or uses text if not found. Include as many as needed. "Used for variations" is set automatically. |
+| `Attribute 1 Value(s)` | attributes:value | `Blue, Red, Green` | List of values. Variations only need 1 value. First is used if multiple get provided. |
+| `Attribute 1 Default` | attributes:default | `Blue` | Default value for variable products. |
+| `Attribute 1 Visible` | attributes:visible | `1` | 1 or 0. Mapping screen labels this as "Attribute Visibility" |
+| `Attribute 1 Global` | attributes:taxonomy | `1` | 1 or 0. Mapping screen labels this as "Is a global attribute?" |
+| `Images` | images | `http://somewhere.com/image.jpg, http://somewhere.com/image2.jpg` | First is featured image. |
 | `Download 1 Name` | downloads | `Download 1` |  |
 | `Download 1 URL` | downloads | `url.zip` |  |
 | `Download Limit` | download_limit | `1` | `n/a` or a limit. |
